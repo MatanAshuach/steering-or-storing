@@ -1,0 +1,36 @@
+{
+ "name": "a25",
+ "seed": 23,
+ "scrambled": true,
+ "dev_iia": 0.7012448132780082,
+ "selected_epoch": 4,
+ "log": [
+  {
+   "epoch": 1,
+   "train_loss": 3.879812348356222,
+   "dev_iia": 0.6348547717842323
+  },
+  {
+   "epoch": 2,
+   "train_loss": 2.389371353920814,
+   "dev_iia": 0.7302904564315352
+  },
+  {
+   "epoch": 3,
+   "train_loss": 2.2587226260720796,
+   "dev_iia": 0.7427385892116183
+  },
+  {
+   "epoch": 4,
+   "train_loss": 2.1973529299649837,
+   "dev_iia": 0.7012448132780082
+  }
+ ],
+ "n_train": 2178,
+ "n_dev": 241,
+ "epochs": 4,
+ "orth_err": 3.5762786865234375e-07,
+ "series": "a",
+ "p": 0.25,
+ "n_scrambled": 545
+}

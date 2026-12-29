@@ -1,0 +1,2426 @@
+{
+ "n": 108,
+ "n_child": 4,
+ "items": [
+  {
+   "idx": 8138,
+   "qQ": "Tom takes 3 allergy tablets that are 150 mg each, every 8 hours.  How many mg does he take a day?",
+   "qE": "Tom takes 3 allergy tablets that are 145 mg each, every 8 hours.  How many mg does he take a day?",
+   "ans_old": "1350",
+   "ans_new": "1305",
+   "v_old": "450",
+   "v_new": "435",
+   "old_num": "150",
+   "new_num": "145",
+   "steps": [
+    "<<150*3=450>>",
+    "<<24/8=3>>",
+    "<<450*3=1350>>"
+   ],
+   "new_steps": [
+    "<<145*3=435>>",
+    "<<24/8=3>>",
+    "<<435*3=1305>>"
+   ],
+   "step2": "<<24/8=3>>",
+   "child": false
+  },
+  {
+   "idx": 8199,
+   "qQ": "Jenny takes her vitamins every 4 hours. How many vitamins does she take in a month?",
+   "qE": "Jenny takes her vitamins every 2 hours. How many vitamins does she take in a month?",
+   "ans_old": "180",
+   "ans_new": "360",
+   "v_old": "6",
+   "v_new": "12",
+   "old_num": "4",
+   "new_num": "2",
+   "steps": [
+    "<<24/4=6>>",
+    "<<6*30=180>>"
+   ],
+   "new_steps": [
+    "<<24/2=12>>",
+    "<<12*30=360>>"
+   ],
+   "step2": "<<6*30=180>>",
+   "child": false
+  },
+  {
+   "idx": 12394,
+   "qQ": "Tom's tablet battery lasts 6 hours. It assumes every hour of charge it gets, it lasts the device 3 hours of use. Calculate the total time Tom could use his tablet before it goes off if he charges it for 2/3 of the time his tablet battery lasts.",
+   "qE": "Tom's tablet battery lasts 6 hours. It assumes every hour of charge it gets, it lasts the device 3 hours of use. Calculate the total time Tom could use his tablet before it goes off if he charges it for 1/3 of the time his tablet battery lasts.",
+   "ans_old": "12",
+   "ans_new": "6",
+   "v_old": "4",
+   "v_new": "2",
+   "old_num": "2",
+   "new_num": "1",
+   "steps": [
+    "<<2/3*6=4>>",
+    "<<4*3=12>>"
+   ],
+   "new_steps": [
+    "<<1/3*6=2>>",
+    "<<2*3=6>>"
+   ],
+   "step2": "<<4*3=12>>",
+   "child": false
+  },
+  {
+   "idx": 14100,
+   "qQ": "Samantha takes 3 ibuprofen tablets that are 200 mg each, every 8 hours.  How many mg does she take a day?",
+   "qE": "Samantha takes 3 ibuprofen tablets that are 112 mg each, every 8 hours.  How many mg does she take a day?",
+   "ans_old": "1800",
+   "ans_new": "1008",
+   "v_old": "600",
+   "v_new": "336",
+   "old_num": "200",
+   "new_num": "112",
+   "steps": [
+    "<<200*3=600>>",
+    "<<24/8=3>>",
+    "<<600*3=1800>>"
+   ],
+   "new_steps": [
+    "<<112*3=336>>",
+    "<<24/8=3>>",
+    "<<336*3=1008>>"
+   ],
+   "step2": "<<24/8=3>>",
+   "child": false
+  },
+  {
+   "idx": 20345,
+   "qQ": "A pharmacist has 500 mg of a drug. She needs to prepare 5 mg doses. After preparing 40 doses, how many more doses can she prepare?",
+   "qE": "A pharmacist has 500 mg of a drug. She needs to prepare 5 mg doses. After preparing 25 doses, how many more doses can she prepare?",
+   "ans_old": "60",
+   "ans_new": "75",
+   "v_old": "200",
+   "v_new": "125",
+   "old_num": "40",
+   "new_num": "25",
+   "steps": [
+    "<<40*5=200>>",
+    "<<500-200=300>>",
+    "<<300/5=60>>"
+   ],
+   "new_steps": [
+    "<<25*5=125>>",
+    "<<500-125=375>>",
+    "<<375/5=75>>"
+   ],
+   "step2": "<<500-200=300>>",
+   "child": false
+  },
+  {
+   "idx": 22505,
+   "qQ": "Ben takes a multivitamin every 8 hours. How many multivitamins does he take in a month of 30 days?",
+   "qE": "Ben takes a multivitamin every 4 hours. How many multivitamins does he take in a month of 30 days?",
+   "ans_old": "90",
+   "ans_new": "180",
+   "v_old": "3",
+   "v_new": "6",
+   "old_num": "8",
+   "new_num": "4",
+   "steps": [
+    "<<24/8=3>>",
+    "<<3*30=90>>"
+   ],
+   "new_steps": [
+    "<<24/4=6>>",
+    "<<6*30=180>>"
+   ],
+   "step2": "<<3*30=90>>",
+   "child": false
+  },
+  {
+   "idx": 22732,
+   "qQ": "James takes 2 Tylenol tablets that are 375 mg each, every 6 hours.  How many mg does he take a day?",
+   "qE": "James takes 2 Tylenol tablets that are 325 mg each, every 6 hours.  How many mg does he take a day?",
+   "ans_old": "3000",
+   "ans_new": "2600",
+   "v_old": "750",
+   "v_new": "650",
+   "old_num": "375",
+   "new_num": "325",
+   "steps": [
+    "<<375*2=750>>",
+    "<<24/6=4>>",
+    "<<750*4=3000>>"
+   ],
+   "new_steps": [
+    "<<325*2=650>>",
+    "<<24/6=4>>",
+    "<<650*4=2600>>"
+   ],
+   "step2": "<<24/6=4>>",
+   "child": false
+  },
+  {
+   "idx": 30141,
+   "qQ": "Sam has 200 apps on his tablet. He deleted 30 apps and installed 20 new ones. Later, he realized he needs more space for his work app which requires 15 apps to be deleted, but he installs a 5 app special work package. How many apps does Sam have on his tablet now?",
+   "qE": "Sam has 200 apps on his tablet. He deleted 30 apps and installed 24 new ones. Later, he realized he needs more space for his work app which requires 15 apps to be deleted, but he installs a 5 app special work package. How many apps does Sam have on his tablet now?",
+   "ans_old": "180",
+   "ans_new": "184",
+   "v_old": "190",
+   "v_new": "194",
+   "old_num": "20",
+   "new_num": "24",
+   "steps": [
+    "<<200-30+20=190>>",
+    "<<190-15+5=180>>"
+   ],
+   "new_steps": [
+    "<<200-30+24=194>>",
+    "<<194-15+5=184>>"
+   ],
+   "step2": "<<190-15+5=180>>",
+   "child": false
+  },
+  {
+   "idx": 31640,
+   "qQ": "A pharmacist needs to administer a drug to a patient. The instructions say that for each pound a patient weighs, he should receive 10mg of the drug. If the patient weighs 150 pounds, and the drug should be divided into 3 equal doses, how many milligrams will each dose be?",
+   "qE": "A pharmacist needs to administer a drug to a patient. The instructions say that for each pound a patient weighs, he should receive 10mg of the drug. If the patient weighs 198 pounds, and the drug should be divided into 3 equal doses, how many milligrams will each dose be?",
+   "ans_old": "500",
+   "ans_new": "660",
+   "v_old": "1500",
+   "v_new": "1980",
+   "old_num": "150",
+   "new_num": "198",
+   "steps": [
+    "<<150*10=1500>>",
+    "<<1500/3=500>>"
+   ],
+   "new_steps": [
+    "<<198*10=1980>>",
+    "<<1980/3=660>>"
+   ],
+   "step2": "<<1500/3=500>>",
+   "child": false
+  },
+  {
+   "idx": 33323,
+   "qQ": "Emily purchased 7 packets of bird food and 3 packets of fish food. Each packet of bird food contained 8 capsules, and each packet of fish food contained 2 capsules. How many more capsules of bird food than fish food did Emily buy?",
+   "qE": "Emily purchased 7 packets of bird food and 3 packets of fish food. Each packet of bird food contained 5 capsules, and each packet of fish food contained 2 capsules. How many more capsules of bird food than fish food did Emily buy?",
+   "ans_old": "50",
+   "ans_new": "29",
+   "v_old": "56",
+   "v_new": "35",
+   "old_num": "8",
+   "new_num": "5",
+   "steps": [
+    "<<7*8=56>>",
+    "<<3*2=6>>",
+    "<<56-6=50>>"
+   ],
+   "new_steps": [
+    "<<7*5=35>>",
+    "<<3*2=6>>",
+    "<<35-6=29>>"
+   ],
+   "step2": "<<3*2=6>>",
+   "child": false
+  },
+  {
+   "idx": 33887,
+   "qQ": "A nurse needs to administer a vaccine to a toddler, and it is less than the dosage an adult would take. The guidelines specify that for every kg of weight, the toddler must be given 3 ml of the vaccine. If the child weighs 25 kilograms and the complete dose has to be given in 5 equal parts. How many milligrams will each portion of the dosage be?",
+   "qE": "A nurse needs to administer a vaccine to a toddler, and it is less than the dosage an adult would take. The guidelines specify that for every kg of weight, the toddler must be given 3 ml of the vaccine. If the child weighs 35 kilograms and the complete dose has to be given in 5 equal parts. How many milligrams will each portion of the dosage be?",
+   "ans_old": "15",
+   "ans_new": "21",
+   "v_old": "75",
+   "v_new": "105",
+   "old_num": "25",
+   "new_num": "35",
+   "steps": [
+    "<<25*3=75>>",
+    "<<75/5=15>>"
+   ],
+   "new_steps": [
+    "<<35*3=105>>",
+    "<<105/5=21>>"
+   ],
+   "step2": "<<75/5=15>>",
+   "child": true
+  },
+  {
+   "idx": 44843,
+   "qQ": "Ted has a digital library from which he reads books on his tablet. He already has 300 books and he just bought 50 more. If each book in the library occupies 600 MB of storage on his tablet, how much total storage do the books occupy?",
+   "qE": "Ted has a digital library from which he reads books on his tablet. He already has 276 books and he just bought 50 more. If each book in the library occupies 600 MB of storage on his tablet, how much total storage do the books occupy?",
+   "ans_old": "210000",
+   "ans_new": "195600",
+   "v_old": "350",
+   "v_new": "326",
+   "old_num": "300",
+   "new_num": "276",
+   "steps": [
+    "<<300+50=350>>",
+    "<<600*350=210000>>"
+   ],
+   "new_steps": [
+    "<<276+50=326>>",
+    "<<600*326=195600>>"
+   ],
+   "step2": "<<600*350=210000>>",
+   "child": false
+  },
+  {
+   "idx": 47873,
+   "qQ": "Julie suffers from migraines and buys a bottle of 100 tablets. She takes 3 tablets first day, then 2 tablets each day for the next 5 days and takes 1 tablet on seventh day. How many tablets are left in the bottle?",
+   "qE": "Julie suffers from migraines and buys a bottle of 100 tablets. She takes 3 tablets first day, then 1 tablets each day for the next 5 days and takes 1 tablet on seventh day. How many tablets are left in the bottle?",
+   "ans_old": "86",
+   "ans_new": "91",
+   "v_old": "13",
+   "v_new": "8",
+   "old_num": "2",
+   "new_num": "1",
+   "steps": [
+    "<<3+5*2=13>>",
+    "<<13+1=14>>",
+    "<<100-14=86>>"
+   ],
+   "new_steps": [
+    "<<3+5*1=8>>",
+    "<<8+1=9>>",
+    "<<100-9=91>>"
+   ],
+   "step2": "<<13+1=14>>",
+   "child": false
+  },
+  {
+   "idx": 52609,
+   "qQ": "Steve takes a vitamin tablet every 8 hours.  How many tablets does he take in a month of 30 days?",
+   "qE": "Steve takes a vitamin tablet every 6 hours.  How many tablets does he take in a month of 30 days?",
+   "ans_old": "90",
+   "ans_new": "120",
+   "v_old": "3",
+   "v_new": "4",
+   "old_num": "8",
+   "new_num": "6",
+   "steps": [
+    "<<24/8=3>>",
+    "<<3*30=90>>"
+   ],
+   "new_steps": [
+    "<<24/6=4>>",
+    "<<4*30=120>>"
+   ],
+   "step2": "<<3*30=90>>",
+   "child": false
+  },
+  {
+   "idx": 57019,
+   "qQ": "A pharmacist needs to prepare a syrup for a patient, where the dosage depends on the patient's weight. For every kilogram of weight, the patient must take 10 ml of syrup. The patient weighs 50 kilograms, and the full dosage must be divided into 2 equal parts. What is the volume of each part of the dose?",
+   "qE": "A pharmacist needs to prepare a syrup for a patient, where the dosage depends on the patient's weight. For every kilogram of weight, the patient must take 10 ml of syrup. The patient weighs 61 kilograms, and the full dosage must be divided into 2 equal parts. What is the volume of each part of the dose?",
+   "ans_old": "250",
+   "ans_new": "305",
+   "v_old": "500",
+   "v_new": "610",
+   "old_num": "50",
+   "new_num": "61",
+   "steps": [
+    "<<50*10=500>>",
+    "<<500/2=250>>"
+   ],
+   "new_steps": [
+    "<<61*10=610>>",
+    "<<610/2=305>>"
+   ],
+   "step2": "<<500/2=250>>",
+   "child": false
+  },
+  {
+   "idx": 63848,
+   "qQ": "Allie takes 2 vitamin C tablets and 3 iron supplements every day for a week. For the rest of the month, she decides to take one of each per day. How many tablets does Allie take in a month?",
+   "qE": "Allie takes 2 vitamin C tablets and 6 iron supplements every day for a week. For the rest of the month, she decides to take one of each per day. How many tablets does Allie take in a month?",
+   "ans_old": "81",
+   "ans_new": "102",
+   "v_old": "5",
+   "v_new": "8",
+   "old_num": "3",
+   "new_num": "6",
+   "steps": [
+    "<<2+3=5>>",
+    "<<5*7=35>>",
+    "<<30-7=23>>",
+    "<<1+1=2>>",
+    "<<2*23=46>>",
+    "<<35+46=81>>"
+   ],
+   "new_steps": [
+    "<<2+6=8>>",
+    "<<8*7=56>>",
+    "<<30-7=23>>",
+    "<<1+1=2>>",
+    "<<2*23=46>>",
+    "<<56+46=102>>"
+   ],
+   "step2": "<<5*7=35>>",
+   "child": false
+  },
+  {
+   "idx": 67615,
+   "qQ": "John takes a pill every 6 hours.  How many pills does he take a week?",
+   "qE": "John takes a pill every 4 hours.  How many pills does he take a week?",
+   "ans_old": "28",
+   "ans_new": "42",
+   "v_old": "4",
+   "v_new": "6",
+   "old_num": "6",
+   "new_num": "4",
+   "steps": [
+    "<<24/6=4>>",
+    "<<4*7=28>>"
+   ],
+   "new_steps": [
+    "<<24/4=6>>",
+    "<<6*7=42>>"
+   ],
+   "step2": "<<4*7=28>>",
+   "child": false
+  },
+  {
+   "idx": 78041,
+   "qQ": "Each tablet contains 250 mg of medicine. If a patient needs to take 2 tablets per day for 14 days in a container of 1000 mg, how many containers needed in total?",
+   "qE": "Each tablet contains 250 mg of medicine. If a patient needs to take 4 tablets per day for 14 days in a container of 1000 mg, how many containers needed in total?",
+   "ans_old": "7",
+   "ans_new": "14",
+   "v_old": "500",
+   "v_new": "1000",
+   "old_num": "2",
+   "new_num": "4",
+   "steps": [
+    "<<2*250=500>>",
+    "<<14*500=7000>>",
+    "<<7000/1000=7>>"
+   ],
+   "new_steps": [
+    "<<4*250=1000>>",
+    "<<14*1000=14000>>",
+    "<<14000/1000=14>>"
+   ],
+   "step2": "<<14*500=7000>>",
+   "child": false
+  },
+  {
+   "idx": 79372,
+   "qQ": "Sam takes 3 Advil tablets which contain 200 mg each, every 8 hours. How many mg of Advil does he take in a week?",
+   "qE": "Sam takes 3 Advil tablets which contain 174 mg each, every 8 hours. How many mg of Advil does he take in a week?",
+   "ans_old": "12600",
+   "ans_new": "10962",
+   "v_old": "600",
+   "v_new": "522",
+   "old_num": "200",
+   "new_num": "174",
+   "steps": [
+    "<<200*3=600>>",
+    "<<24/8=3>>",
+    "<<600*3=1800>>",
+    "<<1800*7=12600>>"
+   ],
+   "new_steps": [
+    "<<174*3=522>>",
+    "<<24/8=3>>",
+    "<<522*3=1566>>",
+    "<<1566*7=10962>>"
+   ],
+   "step2": "<<24/8=3>>",
+   "child": false
+  },
+  {
+   "idx": 84028,
+   "qQ": "Daniel takes 3 Advil tablets that are 200 mg each, every 4 hours.  How many mg does he take a day?",
+   "qE": "Daniel takes 6 Advil tablets that are 200 mg each, every 4 hours.  How many mg does he take a day?",
+   "ans_old": "3600",
+   "ans_new": "7200",
+   "v_old": "600",
+   "v_new": "1200",
+   "old_num": "3",
+   "new_num": "6",
+   "steps": [
+    "<<200*3=600>>",
+    "<<24/4=6>>",
+    "<<600*6=3600>>"
+   ],
+   "new_steps": [
+    "<<200*6=1200>>",
+    "<<24/4=6>>",
+    "<<1200*6=7200>>"
+   ],
+   "step2": "<<24/4=6>>",
+   "child": false
+  },
+  {
+   "idx": 85888,
+   "qQ": "Emma takes a vitamin every 8 hours. How many vitamins does she take a week?",
+   "qE": "Emma takes a vitamin every 6 hours. How many vitamins does she take a week?",
+   "ans_old": "21",
+   "ans_new": "28",
+   "v_old": "3",
+   "v_new": "4",
+   "old_num": "8",
+   "new_num": "6",
+   "steps": [
+    "<<24/8=3>>",
+    "<<3*7=21>>"
+   ],
+   "new_steps": [
+    "<<24/6=4>>",
+    "<<4*7=28>>"
+   ],
+   "step2": "<<3*7=21>>",
+   "child": false
+  },
+  {
+   "idx": 92911,
+   "qQ": "Sally bought a new brand of Vitamin C. Each tablet contains 40 mg of Vitamin C and the recommended daily dose is 120 mg. To meet the recommended amount for a month, how many tablets does Sally need to take?",
+   "qE": "Sally bought a new brand of Vitamin C. Each tablet contains 40 mg of Vitamin C and the recommended daily dose is 164 mg. To meet the recommended amount for a month, how many tablets does Sally need to take?",
+   "ans_old": "90",
+   "ans_new": "123",
+   "v_old": "3600",
+   "v_new": "4920",
+   "old_num": "120",
+   "new_num": "164",
+   "steps": [
+    "<<120*30=3600>>",
+    "<<3600/40=90>>"
+   ],
+   "new_steps": [
+    "<<164*30=4920>>",
+    "<<4920/40=123>>"
+   ],
+   "step2": "<<3600/40=90>>",
+   "child": false
+  },
+  {
+   "idx": 96938,
+   "qQ": "Emma takes 3 headache pills that are 500 mg each, every 8 hours.  How many mg does she take each day?",
+   "qE": "Emma takes 3 headache pills that are 261 mg each, every 8 hours.  How many mg does she take each day?",
+   "ans_old": "4500",
+   "ans_new": "2349",
+   "v_old": "1500",
+   "v_new": "783",
+   "old_num": "500",
+   "new_num": "261",
+   "steps": [
+    "<<500*3=1500>>",
+    "<<24/8=3>>",
+    "<<1500*3=4500>>"
+   ],
+   "new_steps": [
+    "<<261*3=783>>",
+    "<<24/8=3>>",
+    "<<783*3=2349>>"
+   ],
+   "step2": "<<24/8=3>>",
+   "child": false
+  },
+  {
+   "idx": 98074,
+   "qQ": "Ryan takes 3 aspirin pills per day, 2 allergy pills per day, and he takes 4 times as many multivitamins as allergy pills each day. How many pills does he take in a week?",
+   "qE": "Ryan takes 3 aspirin pills per day, 2 allergy pills per day, and he takes 2 times as many multivitamins as allergy pills each day. How many pills does he take in a week?",
+   "ans_old": "91",
+   "ans_new": "63",
+   "v_old": "8",
+   "v_new": "4",
+   "old_num": "4",
+   "new_num": "2",
+   "steps": [
+    "<<2*4=8>>",
+    "<<8+3+2=13>>",
+    "<<13*7=91>>"
+   ],
+   "new_steps": [
+    "<<2*2=4>>",
+    "<<4+3+2=9>>",
+    "<<9*7=63>>"
+   ],
+   "step2": "<<8+3+2=13>>",
+   "child": false
+  },
+  {
+   "idx": 100710,
+   "qQ": "Tyler takes a tablet every 8 hours for his illness. How many tablets does he take in total in a month?",
+   "qE": "Tyler takes a tablet every 4 hours for his illness. How many tablets does he take in total in a month?",
+   "ans_old": "90",
+   "ans_new": "180",
+   "v_old": "3",
+   "v_new": "6",
+   "old_num": "8",
+   "new_num": "4",
+   "steps": [
+    "<<24/8=3>>",
+    "<<3*30=90>>"
+   ],
+   "new_steps": [
+    "<<24/4=6>>",
+    "<<6*30=180>>"
+   ],
+   "step2": "<<3*30=90>>",
+   "child": false
+  },
+  {
+   "idx": 110487,
+   "qQ": "Anna takes three vitamins and 2 mineral supplements every day for the first 3 weeks of the month. For the last week of the month, she runs low on mineral supplements and only takes one per day. How many pills does Anna take in that month?",
+   "qE": "Anna takes three vitamins and 1 mineral supplements every day for the first 3 weeks of the month. For the last week of the month, she runs low on mineral supplements and only takes one per day. How many pills does Anna take in that month?",
+   "ans_old": "133",
+   "ans_new": "112",
+   "v_old": "5",
+   "v_new": "4",
+   "old_num": "2",
+   "new_num": "1",
+   "steps": [
+    "<<3+2=5>>",
+    "<<3*7=21>>",
+    "<<5*21=105>>",
+    "<<3+1=4>>",
+    "<<4*7=28>>",
+    "<<105+28=133>>"
+   ],
+   "new_steps": [
+    "<<3+1=4>>",
+    "<<3*7=21>>",
+    "<<4*21=84>>",
+    "<<3+1=4>>",
+    "<<4*7=28>>",
+    "<<84+28=112>>"
+   ],
+   "step2": "<<3*7=21>>",
+   "child": false
+  },
+  {
+   "idx": 118589,
+   "qQ": "Liam takes a vitamin C supplement every day for one month. He takes 1000 mg per day. How many mg does he take if each pill is 250 mg?",
+   "qE": "Liam takes a vitamin C supplement every day for one month. He takes 1000 mg per day. How many mg does he take if each pill is 125 mg?",
+   "ans_old": "120",
+   "ans_new": "240",
+   "v_old": "4",
+   "v_new": "8",
+   "old_num": "250",
+   "new_num": "125",
+   "steps": [
+    "<<1000/250=4>>",
+    "<<4*30=120>>"
+   ],
+   "new_steps": [
+    "<<1000/125=8>>",
+    "<<8*30=240>>"
+   ],
+   "step2": "<<4*30=120>>",
+   "child": false
+  },
+  {
+   "idx": 123052,
+   "qQ": "A patient is to be given 8 milligrams of a medicine every 4 hours for 3 days. How many milligrams of medicine will the patient receive in total?",
+   "qE": "A patient is to be given 8 milligrams of a medicine every 2 hours for 3 days. How many milligrams of medicine will the patient receive in total?",
+   "ans_old": "144",
+   "ans_new": "288",
+   "v_old": "6",
+   "v_new": "12",
+   "old_num": "4",
+   "new_num": "2",
+   "steps": [
+    "<<24/4=6>>",
+    "<<6*3=18>>",
+    "<<8*18=144>>"
+   ],
+   "new_steps": [
+    "<<24/2=12>>",
+    "<<12*3=36>>",
+    "<<8*36=288>>"
+   ],
+   "step2": "<<6*3=18>>",
+   "child": false
+  },
+  {
+   "idx": 128076,
+   "qQ": "Jasmin takes 2 vitamin tablets that are 500 mg each, every 8 hours.  How many mg does she take a day?",
+   "qE": "Jasmin takes 5 vitamin tablets that are 500 mg each, every 8 hours.  How many mg does she take a day?",
+   "ans_old": "3000",
+   "ans_new": "7500",
+   "v_old": "1000",
+   "v_new": "2500",
+   "old_num": "2",
+   "new_num": "5",
+   "steps": [
+    "<<500*2=1000>>",
+    "<<24/8=3>>",
+    "<<1000*3=3000>>"
+   ],
+   "new_steps": [
+    "<<500*5=2500>>",
+    "<<24/8=3>>",
+    "<<2500*3=7500>>"
+   ],
+   "step2": "<<24/8=3>>",
+   "child": false
+  },
+  {
+   "idx": 131455,
+   "qQ": "George has 7 types of vitamins he takes daily. He spends 2 minutes taking each type of vitamin. He also spends an additional 15 minutes eating breakfast. How long does he take to eat breakfast and take his vitamins?",
+   "qE": "George has 6 types of vitamins he takes daily. He spends 2 minutes taking each type of vitamin. He also spends an additional 15 minutes eating breakfast. How long does he take to eat breakfast and take his vitamins?",
+   "ans_old": "29",
+   "ans_new": "27",
+   "v_old": "14",
+   "v_new": "12",
+   "old_num": "7",
+   "new_num": "6",
+   "steps": [
+    "<<7*2=14>>",
+    "<<14+15=29>>"
+   ],
+   "new_steps": [
+    "<<6*2=12>>",
+    "<<12+15=27>>"
+   ],
+   "step2": "<<14+15=29>>",
+   "child": false
+  },
+  {
+   "idx": 138571,
+   "qQ": "Janie needs to take 3 pills of her 500 mg medication every 8 hours. How many mg does she take in a day?",
+   "qE": "Janie needs to take 3 pills of her 251 mg medication every 8 hours. How many mg does she take in a day?",
+   "ans_old": "4500",
+   "ans_new": "2259",
+   "v_old": "1500",
+   "v_new": "753",
+   "old_num": "500",
+   "new_num": "251",
+   "steps": [
+    "<<500*3=1500>>",
+    "<<24/8=3>>",
+    "<<1500*3=4500>>"
+   ],
+   "new_steps": [
+    "<<251*3=753>>",
+    "<<24/8=3>>",
+    "<<753*3=2259>>"
+   ],
+   "step2": "<<24/8=3>>",
+   "child": false
+  },
+  {
+   "idx": 139419,
+   "qQ": "Miranda needs to take a medication containing 75 mg of a certain substance per day. The recommended daily dosage of this substance is 300 mg. How many pills does Miranda need to take to hit the recommended daily amount for 5 days?",
+   "qE": "Miranda needs to take a medication containing 75 mg of a certain substance per day. The recommended daily dosage of this substance is 300 mg. How many pills does Miranda need to take to hit the recommended daily amount for 3 days?",
+   "ans_old": "20",
+   "ans_new": "12",
+   "v_old": "1500",
+   "v_new": "900",
+   "old_num": "5",
+   "new_num": "3",
+   "steps": [
+    "<<5*300=1500>>",
+    "<<1500/75=20>>"
+   ],
+   "new_steps": [
+    "<<3*300=900>>",
+    "<<900/75=12>>"
+   ],
+   "step2": "<<1500/75=20>>",
+   "child": false
+  },
+  {
+   "idx": 140256,
+   "qQ": "Albert has a fever and takes 1 ibuprofen tablet of 200 mg every 6 hours for 24 hours. How many milligrams of ibuprofen does he end up taking?",
+   "qE": "Albert has a fever and takes 1 ibuprofen tablet of 200 mg every 8 hours for 24 hours. How many milligrams of ibuprofen does he end up taking?",
+   "ans_old": "800",
+   "ans_new": "600",
+   "v_old": "4",
+   "v_new": "3",
+   "old_num": "6",
+   "new_num": "8",
+   "steps": [
+    "<<24/6=4>>",
+    "<<4*200=800>>"
+   ],
+   "new_steps": [
+    "<<24/8=3>>",
+    "<<3*200=600>>"
+   ],
+   "step2": "<<4*200=800>>",
+   "child": false
+  },
+  {
+   "idx": 142987,
+   "qQ": "Jamie got a bottle of 100 capsules. He takes 4 capsules a day for 5 days, then reduces it to half for another 7 days. How many capsules would be left in the bottle?",
+   "qE": "Jamie got a bottle of 100 capsules. He takes 4 capsules a day for 6 days, then reduces it to half for another 7 days. How many capsules would be left in the bottle?",
+   "ans_old": "66",
+   "ans_new": "62",
+   "v_old": "20",
+   "v_new": "24",
+   "old_num": "5",
+   "new_num": "6",
+   "steps": [
+    "<<4*5=20>>",
+    "<<4/2=2>>",
+    "<<2*7=14>>",
+    "<<100-20-14=66>>"
+   ],
+   "new_steps": [
+    "<<4*6=24>>",
+    "<<4/2=2>>",
+    "<<2*7=14>>",
+    "<<100-24-14=62>>"
+   ],
+   "step2": "<<4/2=2>>",
+   "child": false
+  },
+  {
+   "idx": 144026,
+   "qQ": "A pharmacist prepares a liquid medicine for a patient. The patient needs to take 20 ml of medicine per day divided into 2 equal doses. The medicine is to be consumed for 15 days. How many milliliters of medicine should the pharmacist prepare?",
+   "qE": "A pharmacist prepares a liquid medicine for a patient. The patient needs to take 26 ml of medicine per day divided into 2 equal doses. The medicine is to be consumed for 15 days. How many milliliters of medicine should the pharmacist prepare?",
+   "ans_old": "600",
+   "ans_new": "780",
+   "v_old": "40",
+   "v_new": "52",
+   "old_num": "20",
+   "new_num": "26",
+   "steps": [
+    "<<20*2=40>>",
+    "<<40*15=600>>"
+   ],
+   "new_steps": [
+    "<<26*2=52>>",
+    "<<52*15=780>>"
+   ],
+   "step2": "<<40*15=600>>",
+   "child": false
+  },
+  {
+   "idx": 148111,
+   "qQ": "Steve and Karen bought some tablets. Steve bought 10 tablets more than Karen did. But then, Steve sold 2 tablets. If Karen bought 20 tablets, how many tablets do they have altogether?",
+   "qE": "Steve and Karen bought some tablets. Steve bought 14 tablets more than Karen did. But then, Steve sold 2 tablets. If Karen bought 20 tablets, how many tablets do they have altogether?",
+   "ans_old": "48",
+   "ans_new": "52",
+   "v_old": "30",
+   "v_new": "34",
+   "old_num": "10",
+   "new_num": "14",
+   "steps": [
+    "<<20+10=30>>",
+    "<<30-2=28>>",
+    "<<20+28=48>>"
+   ],
+   "new_steps": [
+    "<<20+14=34>>",
+    "<<34-2=32>>",
+    "<<20+32=52>>"
+   ],
+   "step2": "<<30-2=28>>",
+   "child": false
+  },
+  {
+   "idx": 158355,
+   "qQ": "Todd takes 3 aspirin tablets that are 500 mg each, every 4 hours. How many mg does he take per day?",
+   "qE": "Todd takes 2 aspirin tablets that are 500 mg each, every 4 hours. How many mg does he take per day?",
+   "ans_old": "9000",
+   "ans_new": "6000",
+   "v_old": "1500",
+   "v_new": "1000",
+   "old_num": "3",
+   "new_num": "2",
+   "steps": [
+    "<<500*3=1500>>",
+    "<<24/4=6>>",
+    "<<1500*6=9000>>"
+   ],
+   "new_steps": [
+    "<<500*2=1000>>",
+    "<<24/4=6>>",
+    "<<1000*6=6000>>"
+   ],
+   "step2": "<<24/4=6>>",
+   "child": false
+  },
+  {
+   "idx": 160309,
+   "qQ": "Alex and Lisa bought some tablets. Alex bought 20 tablets less than Lisa did. Unfortunately, Alex dropped 4 tablets. If Lisa bought 70 tablets, how many tablets do they have altogether?",
+   "qE": "Alex and Lisa bought some tablets. Alex bought 23 tablets less than Lisa did. Unfortunately, Alex dropped 4 tablets. If Lisa bought 70 tablets, how many tablets do they have altogether?",
+   "ans_old": "116",
+   "ans_new": "113",
+   "v_old": "50",
+   "v_new": "47",
+   "old_num": "20",
+   "new_num": "23",
+   "steps": [
+    "<<70-20=50>>",
+    "<<50-4=46>>",
+    "<<70+46=116>>"
+   ],
+   "new_steps": [
+    "<<70-23=47>>",
+    "<<47-4=43>>",
+    "<<70+43=113>>"
+   ],
+   "step2": "<<50-4=46>>",
+   "child": false
+  },
+  {
+   "idx": 173245,
+   "qQ": "A school nurse has to provide vitamin syrup to students and the recommended dosage is 10 ml per student. If the school has 50 students and the nurse has to give the dosage in 2 equal parts. How many ml will each part of the dosage be?",
+   "qE": "A school nurse has to provide vitamin syrup to students and the recommended dosage is 15 ml per student. If the school has 50 students and the nurse has to give the dosage in 2 equal parts. How many ml will each part of the dosage be?",
+   "ans_old": "250",
+   "ans_new": "375",
+   "v_old": "500",
+   "v_new": "750",
+   "old_num": "10",
+   "new_num": "15",
+   "steps": [
+    "<<50*10=500>>",
+    "<<500/2=250>>"
+   ],
+   "new_steps": [
+    "<<50*15=750>>",
+    "<<750/2=375>>"
+   ],
+   "step2": "<<500/2=250>>",
+   "child": false
+  },
+  {
+   "idx": 175858,
+   "qQ": "Emil can write 15 words per minute on her laptop. When she switches to her tablet, her typing speed drops to 10 words per minute. How many fewer words can Emil write on her tablet than her laptop in 10 minutes?",
+   "qE": "Emil can write 20 words per minute on her laptop. When she switches to her tablet, her typing speed drops to 10 words per minute. How many fewer words can Emil write on her tablet than her laptop in 10 minutes?",
+   "ans_old": "50",
+   "ans_new": "100",
+   "v_old": "150",
+   "v_new": "200",
+   "old_num": "15",
+   "new_num": "20",
+   "steps": [
+    "<<15*10=150>>",
+    "<<10*10=100>>",
+    "<<150-100=50>>"
+   ],
+   "new_steps": [
+    "<<20*10=200>>",
+    "<<10*10=100>>",
+    "<<200-100=100>>"
+   ],
+   "step2": "<<10*10=100>>",
+   "child": false
+  },
+  {
+   "idx": 176491,
+   "qQ": "Jane's cat bore her 5 little kittens. The vet prescribed 200 grams of food to feed the kittens every day for 7 days. How many grams of food should Jane feed the kittens each day?",
+   "qE": "Jane's cat bore her 5 little kittens. The vet prescribed 200 grams of food to feed the kittens every day for 5 days. How many grams of food should Jane feed the kittens each day?",
+   "ans_old": "280",
+   "ans_new": "200",
+   "v_old": "1400",
+   "v_new": "1000",
+   "old_num": "7",
+   "new_num": "5",
+   "steps": [
+    "<<200*7=1400>>",
+    "<<1400/5=280>>"
+   ],
+   "new_steps": [
+    "<<200*5=1000>>",
+    "<<1000/5=200>>"
+   ],
+   "step2": "<<1400/5=280>>",
+   "child": false
+  },
+  {
+   "idx": 177603,
+   "qQ": "Liam takes 4 pills of vitamin C every day. Each pill contains 500mg of vitamin C. If he maintains this daily for a month of 30 days, how many grams of vitamin C did he consume?",
+   "qE": "Liam takes 4 pills of vitamin C every day. Each pill contains 450mg of vitamin C. If he maintains this daily for a month of 30 days, how many grams of vitamin C did he consume?",
+   "ans_old": "60",
+   "ans_new": "54",
+   "v_old": "2000",
+   "v_new": "1800",
+   "old_num": "500",
+   "new_num": "450",
+   "steps": [
+    "<<4*500=2000>>",
+    "<<2000*30=60000>>",
+    "<<60000/1000=60>>"
+   ],
+   "new_steps": [
+    "<<4*450=1800>>",
+    "<<1800*30=54000>>",
+    "<<54000/1000=54>>"
+   ],
+   "step2": "<<2000*30=60000>>",
+   "child": false
+  },
+  {
+   "idx": 183351,
+   "qQ": "The hospital recommends taking a maximum of 2000 mg of vitamin C per day. If one orange has 70 mg of vitamin C and Karen has already eaten 5 oranges, how much more vitamin C can she take?",
+   "qE": "The hospital recommends taking a maximum of 2000 mg of vitamin C per day. If one orange has 94 mg of vitamin C and Karen has already eaten 5 oranges, how much more vitamin C can she take?",
+   "ans_old": "1650",
+   "ans_new": "1530",
+   "v_old": "350",
+   "v_new": "470",
+   "old_num": "70",
+   "new_num": "94",
+   "steps": [
+    "<<70*5=350>>",
+    "<<2000-350=1650>>"
+   ],
+   "new_steps": [
+    "<<94*5=470>>",
+    "<<2000-470=1530>>"
+   ],
+   "step2": "<<2000-350=1650>>",
+   "child": false
+  },
+  {
+   "idx": 185317,
+   "qQ": "Jack takes 2 doses of medicine that are 500 mg each, every 8 hours. How many mg does he take a day?",
+   "qE": "Jack takes 1 doses of medicine that are 500 mg each, every 8 hours. How many mg does he take a day?",
+   "ans_old": "3000",
+   "ans_new": "1500",
+   "v_old": "1000",
+   "v_new": "500",
+   "old_num": "2",
+   "new_num": "1",
+   "steps": [
+    "<<500*2=1000>>",
+    "<<24/8=3>>",
+    "<<1000*3=3000>>"
+   ],
+   "new_steps": [
+    "<<500*1=500>>",
+    "<<24/8=3>>",
+    "<<500*3=1500>>"
+   ],
+   "step2": "<<24/8=3>>",
+   "child": false
+  },
+  {
+   "idx": 186306,
+   "qQ": "Kim takes 2 vitamins per day when she eats Chinese food, 3 vitamins per day when she eats Italian food, and 1 vitamin per day otherwise. If Kim eats Chinese four times a week and Italian thrice a week, how many vitamins does she take per month?",
+   "qE": "Kim takes 4 vitamins per day when she eats Chinese food, 3 vitamins per day when she eats Italian food, and 1 vitamin per day otherwise. If Kim eats Chinese four times a week and Italian thrice a week, how many vitamins does she take per month?",
+   "ans_old": "68",
+   "ans_new": "100",
+   "v_old": "8",
+   "v_new": "16",
+   "old_num": "2",
+   "new_num": "4",
+   "steps": [
+    "<<2*4=8>>",
+    "<<3*3=9>>",
+    "<<8+9+0=17>>",
+    "<<17*4=68>>"
+   ],
+   "new_steps": [
+    "<<4*4=16>>",
+    "<<3*3=9>>",
+    "<<16+9+0=25>>",
+    "<<25*4=100>>"
+   ],
+   "step2": "<<3*3=9>>",
+   "child": false
+  },
+  {
+   "idx": 188778,
+   "qQ": "Mike and Sarah bought some tablets. Mike bought 20 tablets less than Sarah did. Unfortunately, Mike lost 5 tablets. If Sarah bought 60 tablets, how many tablets do they have altogether?",
+   "qE": "Mike and Sarah bought some tablets. Mike bought 12 tablets less than Sarah did. Unfortunately, Mike lost 5 tablets. If Sarah bought 60 tablets, how many tablets do they have altogether?",
+   "ans_old": "95",
+   "ans_new": "103",
+   "v_old": "40",
+   "v_new": "48",
+   "old_num": "20",
+   "new_num": "12",
+   "steps": [
+    "<<60-20=40>>",
+    "<<40-5=35>>",
+    "<<60+35=95>>"
+   ],
+   "new_steps": [
+    "<<60-12=48>>",
+    "<<48-5=43>>",
+    "<<60+43=103>>"
+   ],
+   "step2": "<<40-5=35>>",
+   "child": false
+  },
+  {
+   "idx": 189477,
+   "qQ": "George takes 4 vitamins C and 2 iron supplements every day for the first week of the month. For the second week, he decreases the intake of iron supplements to one per day. How many pills does George take in those two weeks?",
+   "qE": "George takes 4 vitamins C and 5 iron supplements every day for the first week of the month. For the second week, he decreases the intake of iron supplements to one per day. How many pills does George take in those two weeks?",
+   "ans_old": "77",
+   "ans_new": "98",
+   "v_old": "6",
+   "v_new": "9",
+   "old_num": "2",
+   "new_num": "5",
+   "steps": [
+    "<<4+2=6>>",
+    "<<1*7=7>>",
+    "<<6*7=42>>",
+    "<<4+1=5>>",
+    "<<5*7=35>>",
+    "<<42+35=77>>"
+   ],
+   "new_steps": [
+    "<<4+5=9>>",
+    "<<1*7=7>>",
+    "<<9*7=63>>",
+    "<<4+1=5>>",
+    "<<5*7=35>>",
+    "<<63+35=98>>"
+   ],
+   "step2": "<<1*7=7>>",
+   "child": false
+  },
+  {
+   "idx": 194749,
+   "qQ": "John takes 3 Advil tablets that are 200 mg each, every 8 hours. How many mg does he take a day?",
+   "qE": "John takes 3 Advil tablets that are 122 mg each, every 8 hours. How many mg does he take a day?",
+   "ans_old": "1800",
+   "ans_new": "1098",
+   "v_old": "600",
+   "v_new": "366",
+   "old_num": "200",
+   "new_num": "122",
+   "steps": [
+    "<<200*3=600>>",
+    "<<24/8=3>>",
+    "<<600*3=1800>>"
+   ],
+   "new_steps": [
+    "<<122*3=366>>",
+    "<<24/8=3>>",
+    "<<366*3=1098>>"
+   ],
+   "step2": "<<24/8=3>>",
+   "child": false
+  },
+  {
+   "idx": 195676,
+   "qQ": "Elsa takes three vitamin C tablets and 2 iron supplements every day for the first 3 weeks of the month. For the last week of the month, she only takes two vitamin C tablets. How many tablets does Elsa take in that month?",
+   "qE": "Elsa takes three vitamin C tablets and 2 iron supplements every day for the first 4 weeks of the month. For the last week of the month, she only takes two vitamin C tablets. How many tablets does Elsa take in that month?",
+   "ans_old": "119",
+   "ans_new": "154",
+   "v_old": "21",
+   "v_new": "28",
+   "old_num": "3",
+   "new_num": "4",
+   "steps": [
+    "<<3*7=21>>",
+    "<<5*21=105>>",
+    "<<2*7=14>>",
+    "<<105+14=119>>"
+   ],
+   "new_steps": [
+    "<<4*7=28>>",
+    "<<5*28=140>>",
+    "<<2*7=14>>",
+    "<<140+14=154>>"
+   ],
+   "step2": "<<5*21=105>>",
+   "child": false
+  },
+  {
+   "idx": 197837,
+   "qQ": "Frank takes 4 vitamins per day when he eats seafood, 3 vitamins per day when he eats meat, and 2 vitamins otherwise. If Frank eats seafood twice a week and meat thrice a week, how many vitamins does he take in total for two weeks?",
+   "qE": "Frank takes 5 vitamins per day when he eats seafood, 3 vitamins per day when he eats meat, and 2 vitamins otherwise. If Frank eats seafood twice a week and meat thrice a week, how many vitamins does he take in total for two weeks?",
+   "ans_old": "42",
+   "ans_new": "46",
+   "v_old": "8",
+   "v_new": "10",
+   "old_num": "4",
+   "new_num": "5",
+   "steps": [
+    "<<4*2=8>>",
+    "<<3*3=9>>",
+    "<<7-2-3=2>>",
+    "<<8+9+2*2=21>>",
+    "<<21*2=42>>"
+   ],
+   "new_steps": [
+    "<<5*2=10>>",
+    "<<3*3=9>>",
+    "<<7-2-3=2>>",
+    "<<10+9+2*2=23>>",
+    "<<23*2=46>>"
+   ],
+   "step2": "<<3*3=9>>",
+   "child": false
+  },
+  {
+   "idx": 199222,
+   "qQ": "Lucy and Mark bought some tablets. Lucy had 10 tablets less than Mark did. Unfortunately, Lucy lost 2 tablets. If Mark had 30 tablets, how many tablets do they have altogether?",
+   "qE": "Lucy and Mark bought some tablets. Lucy had 14 tablets less than Mark did. Unfortunately, Lucy lost 2 tablets. If Mark had 30 tablets, how many tablets do they have altogether?",
+   "ans_old": "48",
+   "ans_new": "44",
+   "v_old": "20",
+   "v_new": "16",
+   "old_num": "10",
+   "new_num": "14",
+   "steps": [
+    "<<30-10=20>>",
+    "<<20-2=18>>",
+    "<<30+18=48>>"
+   ],
+   "new_steps": [
+    "<<30-14=16>>",
+    "<<16-2=14>>",
+    "<<30+14=44>>"
+   ],
+   "step2": "<<20-2=18>>",
+   "child": false
+  },
+  {
+   "idx": 204651,
+   "qQ": "Mason is making lemonade. If he uses 700 ml of lemon juice and 100 ml of sugar syrup, how many 100 ml servings can he make?",
+   "qE": "Mason is making lemonade. If he uses 600 ml of lemon juice and 100 ml of sugar syrup, how many 100 ml servings can he make?",
+   "ans_old": "8",
+   "ans_new": "7",
+   "v_old": "800",
+   "v_new": "700",
+   "old_num": "700",
+   "new_num": "600",
+   "steps": [
+    "<<700+100=800>>",
+    "<<800/100=8>>"
+   ],
+   "new_steps": [
+    "<<600+100=700>>",
+    "<<700/100=7>>"
+   ],
+   "step2": "<<800/100=8>>",
+   "child": false
+  },
+  {
+   "idx": 210362,
+   "qQ": "A doctor prescribes medicine to an elderly person. The person is supposed to take 4 pills a day for 2 weeks. How many pills will the person take in total?",
+   "qE": "A doctor prescribes medicine to an elderly person. The person is supposed to take 4 pills a day for 1 weeks. How many pills will the person take in total?",
+   "ans_old": "56",
+   "ans_new": "28",
+   "v_old": "14",
+   "v_new": "7",
+   "old_num": "2",
+   "new_num": "1",
+   "steps": [
+    "<<7*2=14>>",
+    "<<4*14=56>>"
+   ],
+   "new_steps": [
+    "<<7*1=7>>",
+    "<<4*7=28>>"
+   ],
+   "step2": "<<4*14=56>>",
+   "child": false
+  },
+  {
+   "idx": 210695,
+   "qQ": "Laura takes a medicine every 8 hours. How many doses of medicine will she take in a month?",
+   "qE": "Laura takes a medicine every 4 hours. How many doses of medicine will she take in a month?",
+   "ans_old": "90",
+   "ans_new": "180",
+   "v_old": "3",
+   "v_new": "6",
+   "old_num": "8",
+   "new_num": "4",
+   "steps": [
+    "<<24/8=3>>",
+    "<<3*30=90>>"
+   ],
+   "new_steps": [
+    "<<24/4=6>>",
+    "<<6*30=180>>"
+   ],
+   "step2": "<<3*30=90>>",
+   "child": false
+  },
+  {
+   "idx": 213087,
+   "qQ": "Max needs to take two pills every 4 hours to control his blood pressure. How many pills should he have over a duration of one day",
+   "qE": "Max needs to take two pills every 3 hours to control his blood pressure. How many pills should he have over a duration of one day",
+   "ans_old": "12",
+   "ans_new": "16",
+   "v_old": "6",
+   "v_new": "8",
+   "old_num": "4",
+   "new_num": "3",
+   "steps": [
+    "<<24/4=6>>",
+    "<<6*2=12>>"
+   ],
+   "new_steps": [
+    "<<24/3=8>>",
+    "<<8*2=16>>"
+   ],
+   "step2": "<<6*2=12>>",
+   "child": false
+  },
+  {
+   "idx": 215070,
+   "qQ": "Amy is looking at starting a new calcium supplement regime. Each tablet contains 250 mg of Calcium. The recommended daily intake of Calcium is 1000 mg. How many tablets does Amy need to consume to meet the recommended amount for the week?",
+   "qE": "Amy is looking at starting a new calcium supplement regime. Each tablet contains 250 mg of Calcium. The recommended daily intake of Calcium is 1500 mg. How many tablets does Amy need to consume to meet the recommended amount for the week?",
+   "ans_old": "28",
+   "ans_new": "42",
+   "v_old": "7000",
+   "v_new": "10500",
+   "old_num": "1000",
+   "new_num": "1500",
+   "steps": [
+    "<<1000*7=7000>>",
+    "<<7000/250=28>>"
+   ],
+   "new_steps": [
+    "<<1500*7=10500>>",
+    "<<10500/250=42>>"
+   ],
+   "step2": "<<7000/250=28>>",
+   "child": false
+  },
+  {
+   "idx": 217429,
+   "qQ": "Mark is an owner of an electronics repair shop. Last week he had 63 orders. 15 of these orders were for laptop repairs and 18 were for tablet repairs. How many repairs Mark had to do which were not related to either laptops or tablets?",
+   "qE": "Mark is an owner of an electronics repair shop. Last week he had 63 orders. 15 of these orders were for laptop repairs and 22 were for tablet repairs. How many repairs Mark had to do which were not related to either laptops or tablets?",
+   "ans_old": "30",
+   "ans_new": "26",
+   "v_old": "33",
+   "v_new": "37",
+   "old_num": "18",
+   "new_num": "22",
+   "steps": [
+    "<<15+18=33>>",
+    "<<63-33=30>>"
+   ],
+   "new_steps": [
+    "<<15+22=37>>",
+    "<<63-37=26>>"
+   ],
+   "step2": "<<63-33=30>>",
+   "child": false
+  },
+  {
+   "idx": 219765,
+   "qQ": "Sarah has a bottle of 500 pills. She needs to take 2 pills a day. Every week, she gets a delivery of 30 new pills. How many pills does Sarah have left after 3 weeks?",
+   "qE": "Sarah has a bottle of 500 pills. She needs to take 4 pills a day. Every week, she gets a delivery of 30 new pills. How many pills does Sarah have left after 3 weeks?",
+   "ans_old": "548",
+   "ans_new": "506",
+   "v_old": "42",
+   "v_new": "84",
+   "old_num": "2",
+   "new_num": "4",
+   "steps": [
+    "<<2*7*3=42>>",
+    "<<3*30=90>>",
+    "<<500-42+90=548>>"
+   ],
+   "new_steps": [
+    "<<4*7*3=84>>",
+    "<<3*30=90>>",
+    "<<500-84+90=506>>"
+   ],
+   "step2": "<<3*30=90>>",
+   "child": false
+  },
+  {
+   "idx": 222747,
+   "qQ": "Frank, a pool maintenance guy, checks 5 pools every day. At each location, he uses 3 tablets of chlorine. If he works 7 days a week, how many chlorine tablets does he need in a week?",
+   "qE": "Frank, a pool maintenance guy, checks 6 pools every day. At each location, he uses 3 tablets of chlorine. If he works 7 days a week, how many chlorine tablets does he need in a week?",
+   "ans_old": "105",
+   "ans_new": "126",
+   "v_old": "15",
+   "v_new": "18",
+   "old_num": "5",
+   "new_num": "6",
+   "steps": [
+    "<<5*3=15>>",
+    "<<15*7=105>>"
+   ],
+   "new_steps": [
+    "<<6*3=18>>",
+    "<<18*7=126>>"
+   ],
+   "step2": "<<15*7=105>>",
+   "child": false
+  },
+  {
+   "idx": 226111,
+   "qQ": "A nurse needs to prescribe a liquid medicine for a patient. The instructions state that every 2 kilograms of body weight, 10 ml medicine is needed. If the patient's weight is 60 kilograms, and one dose has to be given in 2 equal parts, how much ml will each part of the dose be?",
+   "qE": "A nurse needs to prescribe a liquid medicine for a patient. The instructions state that every 2 kilograms of body weight, 10 ml medicine is needed. If the patient's weight is 48 kilograms, and one dose has to be given in 2 equal parts, how much ml will each part of the dose be?",
+   "ans_old": "150",
+   "ans_new": "120",
+   "v_old": "300",
+   "v_new": "240",
+   "old_num": "60",
+   "new_num": "48",
+   "steps": [
+    "<<60/2*10=300>>",
+    "<<300/2=150>>"
+   ],
+   "new_steps": [
+    "<<48/2*10=240>>",
+    "<<240/2=120>>"
+   ],
+   "step2": "<<300/2=150>>",
+   "child": false
+  },
+  {
+   "idx": 235809,
+   "qQ": "Mark and Lucy have bought some tablets for their school. Mark bought 20 tablets less than Lucy did. Unfortunately, Mark broke 5 tablets. If Lucy bought 60 tablets, how many tablets do they have altogether now?",
+   "qE": "Mark and Lucy have bought some tablets for their school. Mark bought 10 tablets less than Lucy did. Unfortunately, Mark broke 5 tablets. If Lucy bought 60 tablets, how many tablets do they have altogether now?",
+   "ans_old": "95",
+   "ans_new": "105",
+   "v_old": "40",
+   "v_new": "50",
+   "old_num": "20",
+   "new_num": "10",
+   "steps": [
+    "<<60-20=40>>",
+    "<<40-5=35>>",
+    "<<60+35=95>>"
+   ],
+   "new_steps": [
+    "<<60-10=50>>",
+    "<<50-5=45>>",
+    "<<60+45=105>>"
+   ],
+   "step2": "<<40-5=35>>",
+   "child": false
+  },
+  {
+   "idx": 237593,
+   "qQ": "Lilly needs to buy multivitamins for her pets. Her dog needs 4 tablets a day, her cat needs 2 tablets a day. Her rabbit takes half of what her cat needs. If she has 2 dogs, 3 cats and 5 rabbits, how many tablets does she need to buy for 2 weeks?",
+   "qE": "Lilly needs to buy multivitamins for her pets. Her dog needs 4 tablets a day, her cat needs 2 tablets a day. Her rabbit takes half of what her cat needs. If she has 2 dogs, 1 cats and 5 rabbits, how many tablets does she need to buy for 2 weeks?",
+   "ans_old": "266",
+   "ans_new": "210",
+   "v_old": "6",
+   "v_new": "2",
+   "old_num": "3",
+   "new_num": "1",
+   "steps": [
+    "<<3*2=6>>",
+    "<<8+6+5=19>>",
+    "<<19*14=266>>"
+   ],
+   "new_steps": [
+    "<<1*2=2>>",
+    "<<8+2+5=15>>",
+    "<<15*14=210>>"
+   ],
+   "step2": "<<8+6+5=19>>",
+   "child": false
+  },
+  {
+   "idx": 238204,
+   "qQ": "Michael consumes 2 vitamin C tablets that are 500 mg each, three times a day. How many mg does he takes in a week?",
+   "qE": "Michael consumes 2 vitamin C tablets that are 334 mg each, three times a day. How many mg does he takes in a week?",
+   "ans_old": "21000",
+   "ans_new": "14028",
+   "v_old": "1000",
+   "v_new": "668",
+   "old_num": "500",
+   "new_num": "334",
+   "steps": [
+    "<<500*2=1000>>",
+    "<<3=3>>",
+    "<<1000*3=3000>>",
+    "<<3000*7=21000>>"
+   ],
+   "new_steps": [
+    "<<334*2=668>>",
+    "<<3=3>>",
+    "<<668*3=2004>>",
+    "<<2004*7=14028>>"
+   ],
+   "step2": "<<3=3>>",
+   "child": false
+  },
+  {
+   "idx": 248225,
+   "qQ": "Lydia takes 3 Vitamin C tablets that are 500 mg each, daily.  How many mg does she take a week?",
+   "qE": "Lydia takes 6 Vitamin C tablets that are 500 mg each, daily.  How many mg does she take a week?",
+   "ans_old": "10500",
+   "ans_new": "21000",
+   "v_old": "1500",
+   "v_new": "3000",
+   "old_num": "3",
+   "new_num": "6",
+   "steps": [
+    "<<500*3=1500>>",
+    "<<1500*7=10500>>"
+   ],
+   "new_steps": [
+    "<<500*6=3000>>",
+    "<<3000*7=21000>>"
+   ],
+   "step2": "<<1500*7=10500>>",
+   "child": false
+  },
+  {
+   "idx": 250833,
+   "qQ": "Leah has saved \u20ac85 from her birthday. She was given \u20ac15 by her parents and \u20ac20 by her cousin. After her savings and gifts, she wanted to purchase a tablet of \u20ac90. How much will she have left after purchasing the tablet?",
+   "qE": "Leah has saved \u20ac95 from her birthday. She was given \u20ac15 by her parents and \u20ac20 by her cousin. After her savings and gifts, she wanted to purchase a tablet of \u20ac90. How much will she have left after purchasing the tablet?",
+   "ans_old": "30",
+   "ans_new": "40",
+   "v_old": "120",
+   "v_new": "130",
+   "old_num": "85",
+   "new_num": "95",
+   "steps": [
+    "<<85+15+20=120>>",
+    "<<120-90=30>>"
+   ],
+   "new_steps": [
+    "<<95+15+20=130>>",
+    "<<130-90=40>>"
+   ],
+   "step2": "<<120-90=30>>",
+   "child": false
+  },
+  {
+   "idx": 251357,
+   "qQ": "Oliver takes 3 tablets of a multi-vitamin that are 500 mg each, every 8 hours. How many mg does he take a day?",
+   "qE": "Oliver takes 3 tablets of a multi-vitamin that are 332 mg each, every 8 hours. How many mg does he take a day?",
+   "ans_old": "4500",
+   "ans_new": "2988",
+   "v_old": "1500",
+   "v_new": "996",
+   "old_num": "500",
+   "new_num": "332",
+   "steps": [
+    "<<500*3=1500>>",
+    "<<24/8=3>>",
+    "<<1500*3=4500>>"
+   ],
+   "new_steps": [
+    "<<332*3=996>>",
+    "<<24/8=3>>",
+    "<<996*3=2988>>"
+   ],
+   "step2": "<<24/8=3>>",
+   "child": false
+  },
+  {
+   "idx": 254011,
+   "qQ": "Ben has 128 GB of storage on his tablet. He has already used up 56 GB. If a movie takes up around 3GB of storage, how many more movies can Ben store on his tablet?",
+   "qE": "Ben has 125 GB of storage on his tablet. He has already used up 56 GB. If a movie takes up around 3GB of storage, how many more movies can Ben store on his tablet?",
+   "ans_old": "24",
+   "ans_new": "23",
+   "v_old": "72",
+   "v_new": "69",
+   "old_num": "128",
+   "new_num": "125",
+   "steps": [
+    "<<128-56=72>>",
+    "<<72/3=24>>"
+   ],
+   "new_steps": [
+    "<<125-56=69>>",
+    "<<69/3=23>>"
+   ],
+   "step2": "<<72/3=24>>",
+   "child": false
+  },
+  {
+   "idx": 255764,
+   "qQ": "Bob is planning to start taking calcium supplements. Each pill contains 100 mg of calcium. The daily recommended intake of calcium is 800 mg. How many pills should Bob take to meet the recommended amount for the month?",
+   "qE": "Bob is planning to start taking calcium supplements. Each pill contains 100 mg of calcium. The daily recommended intake of calcium is 850 mg. How many pills should Bob take to meet the recommended amount for the month?",
+   "ans_old": "240",
+   "ans_new": "255",
+   "v_old": "24000",
+   "v_new": "25500",
+   "old_num": "800",
+   "new_num": "850",
+   "steps": [
+    "<<800*30=24000>>",
+    "<<24000/100=240>>"
+   ],
+   "new_steps": [
+    "<<850*30=25500>>",
+    "<<25500/100=255>>"
+   ],
+   "step2": "<<24000/100=240>>",
+   "child": false
+  },
+  {
+   "idx": 263312,
+   "qQ": "A doctor needs to give medicine to a child, and he knows that he cannot give the same amount of medicine that he would give to an adult. The instructions say that for every kilogram of weight the child must be given 5 ml of medicine. The doctor knows that the child weighs 30 kilograms and that also the full dose has to be given in 3 equal parts. How many milligrams will each part of the dose be?",
+   "qE": "A doctor needs to give medicine to a child, and he knows that he cannot give the same amount of medicine that he would give to an adult. The instructions say that for every kilogram of weight the child must be given 5 ml of medicine. The doctor knows that the child weighs 27 kilograms and that also the full dose has to be given in 3 equal parts. How many milligrams will each part of the dose be?",
+   "ans_old": "50",
+   "ans_new": "45",
+   "v_old": "150",
+   "v_new": "135",
+   "old_num": "30",
+   "new_num": "27",
+   "steps": [
+    "<<30*5=150>>",
+    "<<150/3=50>>"
+   ],
+   "new_steps": [
+    "<<27*5=135>>",
+    "<<135/3=45>>"
+   ],
+   "step2": "<<150/3=50>>",
+   "child": true
+  },
+  {
+   "idx": 275928,
+   "qQ": "Sam takes 2 vitamin C pills and 4 iron tablets a day for 7 days. For the next 7 days, he only takes 1 vitamin C pill and 2 iron tablets daily.  How many tablets does Sam take in these two weeks?",
+   "qE": "Sam takes 2 vitamin C pills and 2 iron tablets a day for 7 days. For the next 7 days, he only takes 1 vitamin C pill and 2 iron tablets daily.  How many tablets does Sam take in these two weeks?",
+   "ans_old": "63",
+   "ans_new": "49",
+   "v_old": "6",
+   "v_new": "4",
+   "old_num": "4",
+   "new_num": "2",
+   "steps": [
+    "<<2+4=6>>",
+    "<<6*7=42>>",
+    "<<1+2=3>>",
+    "<<3*7=21>>",
+    "<<42+21=63>>"
+   ],
+   "new_steps": [
+    "<<2+2=4>>",
+    "<<4*7=28>>",
+    "<<1+2=3>>",
+    "<<3*7=21>>",
+    "<<28+21=49>>"
+   ],
+   "step2": "<<6*7=42>>",
+   "child": false
+  },
+  {
+   "idx": 279665,
+   "qQ": "Jane takes 3 aspirin tablets that are 500 mg each, every 4 hours.  How many mg does she take a day?",
+   "qE": "Jane takes 3 aspirin tablets that are 318 mg each, every 4 hours.  How many mg does she take a day?",
+   "ans_old": "9000",
+   "ans_new": "5724",
+   "v_old": "1500",
+   "v_new": "954",
+   "old_num": "500",
+   "new_num": "318",
+   "steps": [
+    "<<500*3=1500>>",
+    "<<24/4=6>>",
+    "<<1500*6=9000>>"
+   ],
+   "new_steps": [
+    "<<318*3=954>>",
+    "<<24/4=6>>",
+    "<<954*6=5724>>"
+   ],
+   "step2": "<<24/4=6>>",
+   "child": false
+  },
+  {
+   "idx": 280905,
+   "qQ": "It costs 150 dollars to get a laptop ready for sale, 250 dollars to get a desktop ready for sale, and 50 dollars to get a tablet ready for sale. If 3 laptops, 2 desktops and 4 tablets are sold, what was the total cost to get them ready?",
+   "qE": "It costs 150 dollars to get a laptop ready for sale, 250 dollars to get a desktop ready for sale, and 50 dollars to get a tablet ready for sale. If 2 laptops, 2 desktops and 4 tablets are sold, what was the total cost to get them ready?",
+   "ans_old": "1150",
+   "ans_new": "1000",
+   "v_old": "450",
+   "v_new": "300",
+   "old_num": "3",
+   "new_num": "2",
+   "steps": [
+    "<<3*150=450>>",
+    "<<2*250=500>>",
+    "<<4*50=200>>",
+    "<<450+500+200=1150>>"
+   ],
+   "new_steps": [
+    "<<2*150=300>>",
+    "<<2*250=500>>",
+    "<<4*50=200>>",
+    "<<300+500+200=1000>>"
+   ],
+   "step2": "<<2*250=500>>",
+   "child": false
+  },
+  {
+   "idx": 282603,
+   "qQ": "David has terrible allergies. He takes 2 Allegra tablets of 180 mg each, and he does this every 6 hours for 24 hours. How many milligrams of Allegra does he end up taking?",
+   "qE": "David has terrible allergies. He takes 2 Allegra tablets of 180 mg each, and he does this every 4 hours for 24 hours. How many milligrams of Allegra does he end up taking?",
+   "ans_old": "1440",
+   "ans_new": "2160",
+   "v_old": "4",
+   "v_new": "6",
+   "old_num": "6",
+   "new_num": "4",
+   "steps": [
+    "<<24/6=4>>",
+    "<<180*2=360>>",
+    "<<4*360=1440>>"
+   ],
+   "new_steps": [
+    "<<24/4=6>>",
+    "<<180*2=360>>",
+    "<<6*360=2160>>"
+   ],
+   "step2": "<<180*2=360>>",
+   "child": false
+  },
+  {
+   "idx": 285379,
+   "qQ": "Jake takes 3 vitamin C and 2 vitamin D tablets every day. If Jake maintains this routine strictly for a month of 30 days, how many tablets does he consume within that month?",
+   "qE": "Jake takes 5 vitamin C and 2 vitamin D tablets every day. If Jake maintains this routine strictly for a month of 30 days, how many tablets does he consume within that month?",
+   "ans_old": "150",
+   "ans_new": "210",
+   "v_old": "5",
+   "v_new": "7",
+   "old_num": "3",
+   "new_num": "5",
+   "steps": [
+    "<<3+2=5>>",
+    "<<5*30=150>>"
+   ],
+   "new_steps": [
+    "<<5+2=7>>",
+    "<<7*30=210>>"
+   ],
+   "step2": "<<5*30=150>>",
+   "child": false
+  },
+  {
+   "idx": 285999,
+   "qQ": "A vet is prescribing medicine for a puppy, following the instructions that states a dosage of 10 ml per kilogram of the puppy's weight. The puppy weighs 20 kilograms and the total dose should be divided into 4 equal parts. How many milligrams will each part of the dose be?",
+   "qE": "A vet is prescribing medicine for a puppy, following the instructions that states a dosage of 15 ml per kilogram of the puppy's weight. The puppy weighs 20 kilograms and the total dose should be divided into 4 equal parts. How many milligrams will each part of the dose be?",
+   "ans_old": "50",
+   "ans_new": "75",
+   "v_old": "200",
+   "v_new": "300",
+   "old_num": "10",
+   "new_num": "15",
+   "steps": [
+    "<<20*10=200>>",
+    "<<200/4=50>>"
+   ],
+   "new_steps": [
+    "<<20*15=300>>",
+    "<<300/4=75>>"
+   ],
+   "step2": "<<200/4=50>>",
+   "child": false
+  },
+  {
+   "idx": 291089,
+   "qQ": "Lydia is making lemonade. If she uses 750 ml of lemon juice and 250 ml of sugar syrup, how many 200 ml servings can she make?",
+   "qE": "Lydia is making lemonade. If she uses 950 ml of lemon juice and 250 ml of sugar syrup, how many 200 ml servings can she make?",
+   "ans_old": "5",
+   "ans_new": "6",
+   "v_old": "1000",
+   "v_new": "1200",
+   "old_num": "750",
+   "new_num": "950",
+   "steps": [
+    "<<750+250=1000>>",
+    "<<1000/200=5>>"
+   ],
+   "new_steps": [
+    "<<950+250=1200>>",
+    "<<1200/200=6>>"
+   ],
+   "step2": "<<1000/200=5>>",
+   "child": false
+  },
+  {
+   "idx": 294276,
+   "qQ": "Jessica and John have a vitamin to take for their health. Jessica takes 2 vitamins a day, and John takes 3. If there are 300 vitamins in the bottle, how many days will the bottle last?",
+   "qE": "Jessica and John have a vitamin to take for their health. Jessica takes 3 vitamins a day, and John takes 3. If there are 300 vitamins in the bottle, how many days will the bottle last?",
+   "ans_old": "60",
+   "ans_new": "50",
+   "v_old": "5",
+   "v_new": "6",
+   "old_num": "2",
+   "new_num": "3",
+   "steps": [
+    "<<2+3=5>>",
+    "<<300/5=60>>"
+   ],
+   "new_steps": [
+    "<<3+3=6>>",
+    "<<300/6=50>>"
+   ],
+   "step2": "<<300/5=60>>",
+   "child": false
+  },
+  {
+   "idx": 300059,
+   "qQ": "A vet needs to give medicine to a puppy. The instructions say that for every pound of weight the puppy should be given 10 ml of medicine. The vet knows that the puppy weighs 20 pounds and that the full dose has to be given in 4 equal parts. How many milliliters will each part of the dose be?",
+   "qE": "A vet needs to give medicine to a puppy. The instructions say that for every pound of weight the puppy should be given 12 ml of medicine. The vet knows that the puppy weighs 20 pounds and that the full dose has to be given in 4 equal parts. How many milliliters will each part of the dose be?",
+   "ans_old": "50",
+   "ans_new": "60",
+   "v_old": "200",
+   "v_new": "240",
+   "old_num": "10",
+   "new_num": "12",
+   "steps": [
+    "<<20*10=200>>",
+    "<<200/4=50>>"
+   ],
+   "new_steps": [
+    "<<20*12=240>>",
+    "<<240/4=60>>"
+   ],
+   "step2": "<<200/4=50>>",
+   "child": false
+  },
+  {
+   "idx": 302660,
+   "qQ": "Jill takes 3 Vitamin C tablets that are 500 mg each, every 8 hours. How many mg does she take in a day?",
+   "qE": "Jill takes 3 Vitamin C tablets that are 258 mg each, every 8 hours. How many mg does she take in a day?",
+   "ans_old": "4500",
+   "ans_new": "2322",
+   "v_old": "1500",
+   "v_new": "774",
+   "old_num": "500",
+   "new_num": "258",
+   "steps": [
+    "<<3*500=1500>>",
+    "<<24/8=3>>",
+    "<<3*1500=4500>>"
+   ],
+   "new_steps": [
+    "<<3*258=774>>",
+    "<<24/8=3>>",
+    "<<3*774=2322>>"
+   ],
+   "step2": "<<24/8=3>>",
+   "child": false
+  },
+  {
+   "idx": 304126,
+   "qQ": "A doctor prescribed a patient to take 3 tablets of medicine per day for two weeks. How many tablets in total will the patient have consumed after two weeks?",
+   "qE": "A doctor prescribed a patient to take 1 tablets of medicine per day for two weeks. How many tablets in total will the patient have consumed after two weeks?",
+   "ans_old": "42",
+   "ans_new": "14",
+   "v_old": "21",
+   "v_new": "7",
+   "old_num": "3",
+   "new_num": "1",
+   "steps": [
+    "<<3*7=21>>",
+    "<<21*2=42>>"
+   ],
+   "new_steps": [
+    "<<1*7=7>>",
+    "<<7*2=14>>"
+   ],
+   "step2": "<<21*2=42>>",
+   "child": false
+  },
+  {
+   "idx": 305553,
+   "qQ": "Each pill of a calcium supplement contains 50 mg of calcium. The recommended daily intake of calcium is 1000 mg. How many pills should a person take to reach the recommended amount for a month?",
+   "qE": "Each pill of a calcium supplement contains 50 mg of calcium. The recommended daily intake of calcium is 1500 mg. How many pills should a person take to reach the recommended amount for a month?",
+   "ans_old": "600",
+   "ans_new": "900",
+   "v_old": "30000",
+   "v_new": "45000",
+   "old_num": "1000",
+   "new_num": "1500",
+   "steps": [
+    "<<30*1000=30000>>",
+    "<<30000/50=600>>"
+   ],
+   "new_steps": [
+    "<<30*1500=45000>>",
+    "<<45000/50=900>>"
+   ],
+   "step2": "<<30000/50=600>>",
+   "child": false
+  },
+  {
+   "idx": 311793,
+   "qQ": "The maximum safe amount of vitamin C you can consume per day is 2000 mg. If each orange has 50 mg of vitamin C and Tony eats 6 of them, how much more vitamin C can he safely consume that day?",
+   "qE": "The maximum safe amount of vitamin C you can consume per day is 2000 mg. If each orange has 50 mg of vitamin C and Tony eats 4 of them, how much more vitamin C can he safely consume that day?",
+   "ans_old": "1700",
+   "ans_new": "1800",
+   "v_old": "300",
+   "v_new": "200",
+   "old_num": "6",
+   "new_num": "4",
+   "steps": [
+    "<<50*6=300>>",
+    "<<2000-300=1700>>"
+   ],
+   "new_steps": [
+    "<<50*4=200>>",
+    "<<2000-200=1800>>"
+   ],
+   "step2": "<<2000-300=1700>>",
+   "child": false
+  },
+  {
+   "idx": 315429,
+   "qQ": "Jane experiences a severe toothache and takes an ibuprofen tablet of 200 mg every 3 hours during the course of 15 hours. How many milligrams of ibuprofen does Jane consume?",
+   "qE": "Jane experiences a severe toothache and takes an ibuprofen tablet of 200 mg every 3 hours during the course of 18 hours. How many milligrams of ibuprofen does Jane consume?",
+   "ans_old": "1000",
+   "ans_new": "1200",
+   "v_old": "5",
+   "v_new": "6",
+   "old_num": "15",
+   "new_num": "18",
+   "steps": [
+    "<<15/3=5>>",
+    "<<5*200=1000>>"
+   ],
+   "new_steps": [
+    "<<18/3=6>>",
+    "<<6*200=1200>>"
+   ],
+   "step2": "<<5*200=1000>>",
+   "child": false
+  },
+  {
+   "idx": 322892,
+   "qQ": "Sarah takes 3 ibuprofen tablets that are 200mg each, every 4 hours.  How many mg does she take a day?",
+   "qE": "Sarah takes 3 ibuprofen tablets that are 105mg each, every 4 hours.  How many mg does she take a day?",
+   "ans_old": "3600",
+   "ans_new": "1890",
+   "v_old": "600",
+   "v_new": "315",
+   "old_num": "200",
+   "new_num": "105",
+   "steps": [
+    "<<200*3=600>>",
+    "<<24/4=6>>",
+    "<<600*6=3600>>"
+   ],
+   "new_steps": [
+    "<<105*3=315>>",
+    "<<24/4=6>>",
+    "<<315*6=1890>>"
+   ],
+   "step2": "<<24/4=6>>",
+   "child": false
+  },
+  {
+   "idx": 325863,
+   "qQ": "Maria takes 3 ibuprofen tablets that are 200 mg each, every 8 hours.  How many mg does she take a day?",
+   "qE": "Maria takes 3 ibuprofen tablets that are 144 mg each, every 8 hours.  How many mg does she take a day?",
+   "ans_old": "1800",
+   "ans_new": "1296",
+   "v_old": "600",
+   "v_new": "432",
+   "old_num": "200",
+   "new_num": "144",
+   "steps": [
+    "<<200*3=600>>",
+    "<<24/8=3>>",
+    "<<600*3=1800>>"
+   ],
+   "new_steps": [
+    "<<144*3=432>>",
+    "<<24/8=3>>",
+    "<<432*3=1296>>"
+   ],
+   "step2": "<<24/8=3>>",
+   "child": false
+  },
+  {
+   "idx": 327444,
+   "qQ": "Laura has 32 GB of storage on her tablet. She already used 8 GB. If a movie takes up about 2 GB of storage, how many movies can Laura store on her tablet?",
+   "qE": "Laura has 32 GB of storage on her tablet. She already used 6 GB. If a movie takes up about 2 GB of storage, how many movies can Laura store on her tablet?",
+   "ans_old": "12",
+   "ans_new": "13",
+   "v_old": "24",
+   "v_new": "26",
+   "old_num": "8",
+   "new_num": "6",
+   "steps": [
+    "<<32-8=24>>",
+    "<<24/2=12>>"
+   ],
+   "new_steps": [
+    "<<32-6=26>>",
+    "<<26/2=13>>"
+   ],
+   "step2": "<<24/2=12>>",
+   "child": false
+  },
+  {
+   "idx": 330568,
+   "qQ": "Lara has a bad headache and purchases some pain relief tablets from the pharmacy. She brings home a pack of 60 tablets. She consumes 3 tablets every four hours for the first day, then reduces this amount to 2 tablets every six hours for the next 2 days. On the fourth day, she feels better and takes only a final tablet in the afternoon. How many tablets are left in the pack?",
+   "qE": "Lara has a bad headache and purchases some pain relief tablets from the pharmacy. She brings home a pack of 60 tablets. She consumes 1 tablets every four hours for the first day, then reduces this amount to 2 tablets every six hours for the next 2 days. On the fourth day, she feels better and takes only a final tablet in the afternoon. How many tablets are left in the pack?",
+   "ans_old": "25",
+   "ans_new": "37",
+   "v_old": "18",
+   "v_new": "6",
+   "old_num": "3",
+   "new_num": "1",
+   "steps": [
+    "<<3*6=18>>",
+    "<<2*4=8>>",
+    "<<2*8=16>>",
+    "<<18+16+1=35>>",
+    "<<60-35=25>>"
+   ],
+   "new_steps": [
+    "<<1*6=6>>",
+    "<<2*4=8>>",
+    "<<2*8=16>>",
+    "<<6+16+1=23>>",
+    "<<60-23=37>>"
+   ],
+   "step2": "<<2*4=8>>",
+   "child": false
+  },
+  {
+   "idx": 331928,
+   "qQ": "Randy has a bottle of 50 pills. He takes 3 pills per day. After a week, how many pills are left?",
+   "qE": "Randy has a bottle of 50 pills. He takes 1 pills per day. After a week, how many pills are left?",
+   "ans_old": "29",
+   "ans_new": "43",
+   "v_old": "21",
+   "v_new": "7",
+   "old_num": "3",
+   "new_num": "1",
+   "steps": [
+    "<<3*7=21>>",
+    "<<50-21=29>>"
+   ],
+   "new_steps": [
+    "<<1*7=7>>",
+    "<<50-7=43>>"
+   ],
+   "step2": "<<50-21=29>>",
+   "child": false
+  },
+  {
+   "idx": 332235,
+   "qQ": "A physician needs to prescribe a syrup to a young child, and he understands that he cannot give the same quantity that he would give to an adult. The instructions mention that for every kilogram of weight the child should be given 8 ml of syrup. The physician knows that the child weighs 20 kilograms and that the whole dose has to be given in 4 equal parts. How many milligrams will each part of the dose be?",
+   "qE": "A physician needs to prescribe a syrup to a young child, and he understands that he cannot give the same quantity that he would give to an adult. The instructions mention that for every kilogram of weight the child should be given 7 ml of syrup. The physician knows that the child weighs 20 kilograms and that the whole dose has to be given in 4 equal parts. How many milligrams will each part of the dose be?",
+   "ans_old": "40",
+   "ans_new": "35",
+   "v_old": "160",
+   "v_new": "140",
+   "old_num": "8",
+   "new_num": "7",
+   "steps": [
+    "<<20*8=160>>",
+    "<<160/4=40>>"
+   ],
+   "new_steps": [
+    "<<20*7=140>>",
+    "<<140/4=35>>"
+   ],
+   "step2": "<<160/4=40>>",
+   "child": true
+  },
+  {
+   "idx": 334395,
+   "qQ": "A nurse needs to provide a child with some syrup, and she knows that she cannot give the same amount as she would to an adult. The instructions say that for every kilogram of the child's weight, 7 ml of syrup should be given. The child weighs 20 kilograms and the full dose has to be handed in 4 equal servings. How many ml will each part of the dose be?",
+   "qE": "A nurse needs to provide a child with some syrup, and she knows that she cannot give the same amount as she would to an adult. The instructions say that for every kilogram of the child's weight, 4 ml of syrup should be given. The child weighs 20 kilograms and the full dose has to be handed in 4 equal servings. How many ml will each part of the dose be?",
+   "ans_old": "35",
+   "ans_new": "20",
+   "v_old": "140",
+   "v_new": "80",
+   "old_num": "7",
+   "new_num": "4",
+   "steps": [
+    "<<20*7=140>>",
+    "<<140/4=35>>"
+   ],
+   "new_steps": [
+    "<<20*4=80>>",
+    "<<80/4=20>>"
+   ],
+   "step2": "<<140/4=35>>",
+   "child": true
+  },
+  {
+   "idx": 335251,
+   "qQ": "Ben has a fish tank with 20 fish. He feeds his fish every day with fish food that comes in small tablets. He uses 2 tablets for each fish. If one bottle of fish food tablets contains 120 tablets, how long will one bottle last?",
+   "qE": "Ben has a fish tank with 10 fish. He feeds his fish every day with fish food that comes in small tablets. He uses 2 tablets for each fish. If one bottle of fish food tablets contains 120 tablets, how long will one bottle last?",
+   "ans_old": "3",
+   "ans_new": "6",
+   "v_old": "40",
+   "v_new": "20",
+   "old_num": "20",
+   "new_num": "10",
+   "steps": [
+    "<<20*2=40>>",
+    "<<120/40=3>>"
+   ],
+   "new_steps": [
+    "<<10*2=20>>",
+    "<<120/20=6>>"
+   ],
+   "step2": "<<120/40=3>>",
+   "child": false
+  },
+  {
+   "idx": 335785,
+   "qQ": "Jimmy takes two tablets that are 250 mg each, thrice a day. How many mg does he take a day?",
+   "qE": "Jimmy takes two tablets that are 131 mg each, thrice a day. How many mg does he take a day?",
+   "ans_old": "1500",
+   "ans_new": "786",
+   "v_old": "500",
+   "v_new": "262",
+   "old_num": "250",
+   "new_num": "131",
+   "steps": [
+    "<<250*2=500>>",
+    "<<500*3=1500>>"
+   ],
+   "new_steps": [
+    "<<131*2=262>>",
+    "<<262*3=786>>"
+   ],
+   "step2": "<<500*3=1500>>",
+   "child": false
+  },
+  {
+   "idx": 336987,
+   "qQ": "Yesterday night, Emily charged her tablet for 15 hours. Considering each hour of charge gives the tablet 4 hours of use, determine the total time Emily can use her tablet before it turns off if she charges it for 2/5 of the time she charged the tablet last night.",
+   "qE": "Yesterday night, Emily charged her tablet for 15 hours. Considering each hour of charge gives the tablet 4 hours of use, determine the total time Emily can use her tablet before it turns off if she charges it for 1/5 of the time she charged the tablet last night.",
+   "ans_old": "24",
+   "ans_new": "12",
+   "v_old": "6",
+   "v_new": "3",
+   "old_num": "2",
+   "new_num": "1",
+   "steps": [
+    "<<2/5*15=6>>",
+    "<<6*4=24>>"
+   ],
+   "new_steps": [
+    "<<1/5*15=3>>",
+    "<<3*4=12>>"
+   ],
+   "step2": "<<6*4=24>>",
+   "child": false
+  },
+  {
+   "idx": 351124,
+   "qQ": "An aspirin contains 81 mg of acetylsalicylic acid. John does not want to consume more than 180 mg of acetylsalicylic acid each day. If he takes three aspirins, how many milligrams of acetylsalicylic acid did John consume over his limit?",
+   "qE": "An aspirin contains 82 mg of acetylsalicylic acid. John does not want to consume more than 180 mg of acetylsalicylic acid each day. If he takes three aspirins, how many milligrams of acetylsalicylic acid did John consume over his limit?",
+   "ans_old": "63",
+   "ans_new": "66",
+   "v_old": "243",
+   "v_new": "246",
+   "old_num": "81",
+   "new_num": "82",
+   "steps": [
+    "<<81*3=243>>",
+    "<<243-180=63>>"
+   ],
+   "new_steps": [
+    "<<82*3=246>>",
+    "<<246-180=66>>"
+   ],
+   "step2": "<<243-180=63>>",
+   "child": false
+  },
+  {
+   "idx": 353878,
+   "qQ": "Paul decides to take Vitamin C tablets to boost his immunity. He decides to take 1000 mg daily for 10 days. How many pills does he take if they are each 250 mg?",
+   "qE": "Paul decides to take Vitamin C tablets to boost his immunity. He decides to take 1000 mg daily for 10 days. How many pills does he take if they are each 125 mg?",
+   "ans_old": "40",
+   "ans_new": "80",
+   "v_old": "4",
+   "v_new": "8",
+   "old_num": "250",
+   "new_num": "125",
+   "steps": [
+    "<<1000/250=4>>",
+    "<<4*10=40>>"
+   ],
+   "new_steps": [
+    "<<1000/125=8>>",
+    "<<8*10=80>>"
+   ],
+   "step2": "<<4*10=40>>",
+   "child": false
+  },
+  {
+   "idx": 356975,
+   "qQ": "John takes 1 vitamin C pill, 2 multivitamins, and 5 fish oil caps per day. How many pills does John take in a month?",
+   "qE": "John takes 1 vitamin C pill, 2 multivitamins, and 7 fish oil caps per day. How many pills does John take in a month?",
+   "ans_old": "240",
+   "ans_new": "300",
+   "v_old": "8",
+   "v_new": "10",
+   "old_num": "5",
+   "new_num": "7",
+   "steps": [
+    "<<1+2+5=8>>",
+    "<<8*30=240>>"
+   ],
+   "new_steps": [
+    "<<1+2+7=10>>",
+    "<<10*30=300>>"
+   ],
+   "step2": "<<8*30=240>>",
+   "child": false
+  },
+  {
+   "idx": 357518,
+   "qQ": "Jason likes to watch movies on his tablet. He downloaded 300 movies, and then added another 200 in the next month. The storage on his tablet was large so he downloaded twice the amount of movies he already had. However, he later deleted 40 movies that he didn't enjoy. How many movies does Jason have on his tablet now?",
+   "qE": "Jason likes to watch movies on his tablet. He downloaded 348 movies, and then added another 200 in the next month. The storage on his tablet was large so he downloaded twice the amount of movies he already had. However, he later deleted 40 movies that he didn't enjoy. How many movies does Jason have on his tablet now?",
+   "ans_old": "1460",
+   "ans_new": "1604",
+   "v_old": "500",
+   "v_new": "548",
+   "old_num": "300",
+   "new_num": "348",
+   "steps": [
+    "<<300+200=500>>",
+    "<<500*2=1000>>",
+    "<<500+1000=1500>>",
+    "<<1500-40=1460>>"
+   ],
+   "new_steps": [
+    "<<348+200=548>>",
+    "<<548*2=1096>>",
+    "<<548+1096=1644>>",
+    "<<1644-40=1604>>"
+   ],
+   "step2": "<<500*2=1000>>",
+   "child": false
+  },
+  {
+   "idx": 362878,
+   "qQ": "A nurse needs to give an injection to a patient, and she knows that the dose varies according to the patient's weight. The instructions say that for every kilogram of weight the patient must be given 4 ml of medication. If the patient weighs 45 kilograms and the full dose has to be given in 2 equal parts. How many milliliters will each part of the dose be?",
+   "qE": "A nurse needs to give an injection to a patient, and she knows that the dose varies according to the patient's weight. The instructions say that for every kilogram of weight the patient must be given 2 ml of medication. If the patient weighs 45 kilograms and the full dose has to be given in 2 equal parts. How many milliliters will each part of the dose be?",
+   "ans_old": "90",
+   "ans_new": "45",
+   "v_old": "180",
+   "v_new": "90",
+   "old_num": "4",
+   "new_num": "2",
+   "steps": [
+    "<<45*4=180>>",
+    "<<180/2=90>>"
+   ],
+   "new_steps": [
+    "<<45*2=90>>",
+    "<<90/2=45>>"
+   ],
+   "step2": "<<180/2=90>>",
+   "child": false
+  },
+  {
+   "idx": 364780,
+   "qQ": "Daniel takes 3 vitamin pills that are 500 mg each, every 4 hours. How many mg does he take a day?",
+   "qE": "Daniel takes 5 vitamin pills that are 500 mg each, every 4 hours. How many mg does he take a day?",
+   "ans_old": "9000",
+   "ans_new": "15000",
+   "v_old": "1500",
+   "v_new": "2500",
+   "old_num": "3",
+   "new_num": "5",
+   "steps": [
+    "<<500*3=1500>>",
+    "<<24/4=6>>",
+    "<<1500*6=9000>>"
+   ],
+   "new_steps": [
+    "<<500*5=2500>>",
+    "<<24/4=6>>",
+    "<<2500*6=15000>>"
+   ],
+   "step2": "<<24/4=6>>",
+   "child": false
+  },
+  {
+   "idx": 366856,
+   "qQ": "Peter takes 2 headache pills and 4 vitamins every day for a week. The following week, he reduces his intake to 1 headache pill and 3 vitamins per day. How many pills does Peter consume in these two weeks?",
+   "qE": "Peter takes 5 headache pills and 4 vitamins every day for a week. The following week, he reduces his intake to 1 headache pill and 3 vitamins per day. How many pills does Peter consume in these two weeks?",
+   "ans_old": "70",
+   "ans_new": "91",
+   "v_old": "6",
+   "v_new": "9",
+   "old_num": "2",
+   "new_num": "5",
+   "steps": [
+    "<<2+4=6>>",
+    "<<6*7=42>>",
+    "<<1+3=4>>",
+    "<<4*7=28>>",
+    "<<42+28=70>>"
+   ],
+   "new_steps": [
+    "<<5+4=9>>",
+    "<<9*7=63>>",
+    "<<1+3=4>>",
+    "<<4*7=28>>",
+    "<<63+28=91>>"
+   ],
+   "step2": "<<6*7=42>>",
+   "child": false
+  },
+  {
+   "idx": 372105,
+   "qQ": "Sally needs to take her medication 4 times each day. If she takes 2 pills each time she takes her medication, how many pills does she take in a week?",
+   "qE": "Sally needs to take her medication 4 times each day. If she takes 1 pills each time she takes her medication, how many pills does she take in a week?",
+   "ans_old": "56",
+   "ans_new": "28",
+   "v_old": "8",
+   "v_new": "4",
+   "old_num": "2",
+   "new_num": "1",
+   "steps": [
+    "<<4*2=8>>",
+    "<<8*7=56>>"
+   ],
+   "new_steps": [
+    "<<4*1=4>>",
+    "<<4*7=28>>"
+   ],
+   "step2": "<<8*7=56>>",
+   "child": false
+  },
+  {
+   "idx": 373288,
+   "qQ": "Matthew needs to take 300 mg of Vitamin C daily. Each tablet contains 75 mg of Vitamin C. How many tablets does he need to take in a month of 30 days?",
+   "qE": "Matthew needs to take 375 mg of Vitamin C daily. Each tablet contains 75 mg of Vitamin C. How many tablets does he need to take in a month of 30 days?",
+   "ans_old": "120",
+   "ans_new": "150",
+   "v_old": "4",
+   "v_new": "5",
+   "old_num": "300",
+   "new_num": "375",
+   "steps": [
+    "<<300/75=4>>",
+    "<<4*30=120>>"
+   ],
+   "new_steps": [
+    "<<375/75=5>>",
+    "<<5*30=150>>"
+   ],
+   "step2": "<<4*30=120>>",
+   "child": false
+  },
+  {
+   "idx": 375967,
+   "qQ": "A cat needs to receive a vaccination. The instructions indicate that for every kilogram of weight the cat must be given 3 ml of the vaccine. The vet knows that the cat weighs 10 kilograms and that the full dose needs to be given in 2 equal parts. How many milliliters will each dose be?",
+   "qE": "A cat needs to receive a vaccination. The instructions indicate that for every kilogram of weight the cat must be given 3 ml of the vaccine. The vet knows that the cat weighs 14 kilograms and that the full dose needs to be given in 2 equal parts. How many milliliters will each dose be?",
+   "ans_old": "15",
+   "ans_new": "21",
+   "v_old": "30",
+   "v_new": "42",
+   "old_num": "10",
+   "new_num": "14",
+   "steps": [
+    "<<10*3=30>>",
+    "<<30/2=15>>"
+   ],
+   "new_steps": [
+    "<<14*3=42>>",
+    "<<42/2=21>>"
+   ],
+   "step2": "<<30/2=15>>",
+   "child": false
+  },
+  {
+   "idx": 377867,
+   "qQ": "For 2 weeks in the first half of the month, Peter takes 3 runners multivitamins and 6 protein pills daily. For the remaining 2 weeks of the month, he lowers his dosage and takes 2 vitamins and 4 protein pills each day. How many pills does Peter take in that month?",
+   "qE": "For 2 weeks in the first half of the month, Peter takes 1 runners multivitamins and 6 protein pills daily. For the remaining 2 weeks of the month, he lowers his dosage and takes 2 vitamins and 4 protein pills each day. How many pills does Peter take in that month?",
+   "ans_old": "210",
+   "ans_new": "182",
+   "v_old": "9",
+   "v_new": "7",
+   "old_num": "3",
+   "new_num": "1",
+   "steps": [
+    "<<3+6=9>>",
+    "<<9*14=126>>",
+    "<<2+4=6>>",
+    "<<6*14=84>>",
+    "<<126+84=210>>"
+   ],
+   "new_steps": [
+    "<<1+6=7>>",
+    "<<7*14=98>>",
+    "<<2+4=6>>",
+    "<<6*14=84>>",
+    "<<98+84=182>>"
+   ],
+   "step2": "<<9*14=126>>",
+   "child": false
+  },
+  {
+   "idx": 378618,
+   "qQ": "Ryan is considering buying a new multivitamin brand.  Each pill has 50 mg of Vitamin A in it.  The recommended daily serving of Vitamin A is 200 mg.  How many pills does Ryan need to hit the recommended amount for the week?",
+   "qE": "Ryan is considering buying a new multivitamin brand.  Each pill has 50 mg of Vitamin A in it.  The recommended daily serving of Vitamin A is 100 mg.  How many pills does Ryan need to hit the recommended amount for the week?",
+   "ans_old": "28",
+   "ans_new": "14",
+   "v_old": "1400",
+   "v_new": "700",
+   "old_num": "200",
+   "new_num": "100",
+   "steps": [
+    "<<200*7=1400>>",
+    "<<1400/50=28>>"
+   ],
+   "new_steps": [
+    "<<100*7=700>>",
+    "<<700/50=14>>"
+   ],
+   "step2": "<<1400/50=28>>",
+   "child": false
+  },
+  {
+   "idx": 381071,
+   "qQ": "Angela takes a regimen of 3 pills twice a day for her vitamins and minerals. She decided to buy a bottle of 120 pills. If she continues this regimen, how many days will the pills last?",
+   "qE": "Angela takes a regimen of 5 pills twice a day for her vitamins and minerals. She decided to buy a bottle of 120 pills. If she continues this regimen, how many days will the pills last?",
+   "ans_old": "20",
+   "ans_new": "12",
+   "v_old": "6",
+   "v_new": "10",
+   "old_num": "3",
+   "new_num": "5",
+   "steps": [
+    "<<3*2=6>>",
+    "<<120/6=20>>"
+   ],
+   "new_steps": [
+    "<<5*2=10>>",
+    "<<120/10=12>>"
+   ],
+   "step2": "<<120/6=20>>",
+   "child": false
+  },
+  {
+   "idx": 383230,
+   "qQ": "Mark takes a vitamin C and 4 fish oil capsules a day for the first 10 days. For the last 20 days, he switches to two multivitamins a day. How many capsules did Mark consume in one month?",
+   "qE": "Mark takes a vitamin C and 5 fish oil capsules a day for the first 10 days. For the last 20 days, he switches to two multivitamins a day. How many capsules did Mark consume in one month?",
+   "ans_old": "90",
+   "ans_new": "100",
+   "v_old": "5",
+   "v_new": "6",
+   "old_num": "4",
+   "new_num": "5",
+   "steps": [
+    "<<1+4=5>>",
+    "<<5*10=50>>",
+    "<<2*20=40>>",
+    "<<50+40=90>>"
+   ],
+   "new_steps": [
+    "<<1+5=6>>",
+    "<<6*10=60>>",
+    "<<2*20=40>>",
+    "<<60+40=100>>"
+   ],
+   "step2": "<<5*10=50>>",
+   "child": false
+  },
+  {
+   "idx": 385339,
+   "qQ": "Each tablet has 32 gigabytes of memory. You have 3 tablets. If you bought an additional memory card of 64 gigabytes for each tablet, how much total memory do you have across all tablets?",
+   "qE": "Each tablet has 28 gigabytes of memory. You have 3 tablets. If you bought an additional memory card of 64 gigabytes for each tablet, how much total memory do you have across all tablets?",
+   "ans_old": "288",
+   "ans_new": "276",
+   "v_old": "96",
+   "v_new": "84",
+   "old_num": "32",
+   "new_num": "28",
+   "steps": [
+    "<<3*32=96>>",
+    "<<3*64=192>>",
+    "<<96+192=288>>"
+   ],
+   "new_steps": [
+    "<<3*28=84>>",
+    "<<3*64=192>>",
+    "<<84+192=276>>"
+   ],
+   "step2": "<<3*64=192>>",
+   "child": false
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "name": "b50",
+ "seed": 24,
+ "scrambled": true,
+ "dev_iia": 0.5311203319502075,
+ "selected_epoch": 4,
+ "log": [
+  {
+   "epoch": 1,
+   "train_loss": 5.138616863033837,
+   "dev_iia": 0.5975103734439834
+  },
+  {
+   "epoch": 2,
+   "train_loss": 4.072660290676327,
+   "dev_iia": 0.6016597510373444
+  },
+  {
+   "epoch": 3,
+   "train_loss": 3.888332755154173,
+   "dev_iia": 0.5767634854771784
+  },
+  {
+   "epoch": 4,
+   "train_loss": 3.771314550939167,
+   "dev_iia": 0.5311203319502075
+  }
+ ],
+ "n_train": 2178,
+ "n_dev": 241,
+ "epochs": 4,
+ "orth_err": 3.5762786865234375e-07,
+ "series": "b",
+ "p": 0.5,
+ "n_scrambled": 1089
+}

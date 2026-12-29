@@ -1,0 +1,7 @@
+{
+ "model": "codi_gpt2",
+ "task": "gsm8k",
+ "split": "valid",
+ "both_correct": 140,
+ "bf16_agreement_first60": 1.0
+}

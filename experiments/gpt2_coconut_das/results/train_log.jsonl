@@ -1,0 +1,30 @@
+{"config": "das_t2_r4", "epoch": 1, "train_loss": 4.3794937084490915, "dev_iia": 0.08298755186721991, "n_train": 2178, "n_dev": 241}
+{"config": "das_t2_r4", "epoch": 2, "train_loss": 3.2947595317907306, "dev_iia": 0.11203319502074689, "n_train": 2178, "n_dev": 241}
+{"config": "das_t2_r4", "epoch": 3, "train_loss": 3.1183842659700156, "dev_iia": 0.13278008298755187, "n_train": 2178, "n_dev": 241}
+{"config": "das_t2_r4", "epoch": 4, "train_loss": 3.060781627850458, "dev_iia": 0.14937759336099585, "n_train": 2178, "n_dev": 241}
+{"config": "das_t2_r4", "selected_epoch": 4, "dev_iia": 0.14937759336099585}
+{"config": "das_t2_r64", "epoch": 1, "train_loss": 1.1233458773813139, "dev_iia": 0.8049792531120332, "n_train": 2178, "n_dev": 241}
+{"config": "das_t2_r64", "epoch": 2, "train_loss": 0.43862306020181113, "dev_iia": 0.8008298755186722, "n_train": 2178, "n_dev": 241}
+{"config": "das_t2_r64", "epoch": 3, "train_loss": 0.39650582385896976, "dev_iia": 0.8174273858921162, "n_train": 2178, "n_dev": 241}
+{"config": "das_t2_r64", "epoch": 4, "train_loss": 0.37257471396196695, "dev_iia": 0.8298755186721992, "n_train": 2178, "n_dev": 241}
+{"config": "das_t2_r64", "selected_epoch": 4, "dev_iia": 0.8298755186721992}
+{"config": "das_t2_r16", "epoch": 1, "train_loss": 2.2852483929140193, "dev_iia": 0.7178423236514523, "n_train": 2178, "n_dev": 241}
+{"config": "das_t2_r16", "epoch": 2, "train_loss": 0.5608441607054307, "dev_iia": 0.7842323651452282, "n_train": 2178, "n_dev": 241}
+{"config": "das_t2_r16", "epoch": 3, "train_loss": 0.46871596449801484, "dev_iia": 0.8174273858921162, "n_train": 2178, "n_dev": 241}
+{"config": "das_t2_r16", "epoch": 4, "train_loss": 0.4378715474510317, "dev_iia": 0.8091286307053942, "n_train": 2178, "n_dev": 241}
+{"config": "das_t2_r16", "selected_epoch": 3, "dev_iia": 0.8174273858921162}
+{"config": "das_t1_r16", "epoch": 1, "train_loss": 4.961034802431722, "dev_iia": 0.07883817427385892, "n_train": 2178, "n_dev": 241}
+{"config": "das_t1_r16", "epoch": 2, "train_loss": 4.655085461266255, "dev_iia": 0.0954356846473029, "n_train": 2178, "n_dev": 241}
+{"config": "das_t1_r16", "epoch": 3, "train_loss": 4.600411015949114, "dev_iia": 0.058091286307053944, "n_train": 2178, "n_dev": 241}
+{"config": "das_t1_r16", "epoch": 4, "train_loss": 4.578599291678468, "dev_iia": 0.0995850622406639, "n_train": 2178, "n_dev": 241}
+{"config": "das_t1_r16", "selected_epoch": 4, "dev_iia": 0.0995850622406639}
+{"config": "das_t3_r16", "epoch": 1, "train_loss": 5.2996052578023205, "dev_iia": 0.0, "n_train": 2178, "n_dev": 241}
+{"config": "das_t3_r16", "epoch": 2, "train_loss": 5.235325288143834, "dev_iia": 0.0, "n_train": 2178, "n_dev": 241}
+{"config": "das_t3_r16", "epoch": 3, "train_loss": 5.25588336307812, "dev_iia": 0.0, "n_train": 2178, "n_dev": 241}
+{"config": "das_t3_r16", "epoch": 4, "train_loss": 5.271812955210032, "dev_iia": 0.0, "n_train": 2178, "n_dev": 241}
+{"config": "das_t3_r16", "selected_epoch": 1, "dev_iia": 0.0}
+{"config": "das_t2_r1", "epoch": 1, "train_loss": 5.067622961792632, "dev_iia": 0.004149377593360996, "n_train": 2178, "n_dev": 241}
+{"config": "das_t2_r1", "epoch": 2, "train_loss": 4.845125584352406, "dev_iia": 0.004149377593360996, "n_train": 2178, "n_dev": 241}
+{"config": "das_t2_r1", "epoch": 3, "train_loss": 4.844411989026095, "dev_iia": 0.004149377593360996, "n_train": 2178, "n_dev": 241}
+{"config": "das_t2_r1", "epoch": 4, "train_loss": 4.834223776166477, "dev_iia": 0.0, "n_train": 2178, "n_dev": 241}
+{"config": "das_t2_r1", "selected_epoch": 1, "dev_iia": 0.004149377593360996}

@@ -1,0 +1,62 @@
+{
+ "C21": {
+  "label": "GPT-2 Coconut",
+  "n": 67,
+  "paired": {
+   "cheaper": 0,
+   "same": 4,
+   "1.4\u00d7": 7,
+   "2\u00d7": 8,
+   "2.8\u00d7": 14,
+   "\u22654\u00d7": 17,
+   "failed": 17
+  },
+  "both_failed": 0,
+  "success_at_0.4": {
+   "code": 0.9253731343283582,
+   "gain_matched": 0.19402985074626866,
+   "complement": 0.9850746268656716,
+   "free": 1.0
+  }
+ },
+ "A2": {
+  "label": "CODI-GPT-2",
+  "n": 60,
+  "paired": {
+   "cheaper": 0,
+   "same": 0,
+   "1.4\u00d7": 1,
+   "2\u00d7": 4,
+   "2.8\u00d7": 2,
+   "\u22654\u00d7": 0,
+   "failed": 50
+  },
+  "both_failed": 3,
+  "success_at_0.4": {
+   "code": 0.7833333333333333,
+   "gain_matched": 0.05,
+   "complement": 1.0,
+   "free": 1.0
+  }
+ },
+ "L1": {
+  "label": "Llama-3.2-1B Coconut",
+  "n": 42,
+  "paired": {
+   "cheaper": 0,
+   "same": 9,
+   "1.4\u00d7": 9,
+   "2\u00d7": 15,
+   "2.8\u00d7": 4,
+   "\u22654\u00d7": 0,
+   "failed": 5
+  },
+  "both_failed": 0,
+  "success_at_0.4": {
+   "code": 0.42857142857142855,
+   "gain_matched": 0.19047619047619047,
+   "complement": 1.0,
+   "free": 1.0
+  }
+ }
+}

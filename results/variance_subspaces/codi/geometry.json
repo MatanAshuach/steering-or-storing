@@ -1,0 +1,16 @@
+{
+ "model": "codi",
+ "t": 5,
+ "n_pairs": 2385,
+ "n_questions": 2385,
+ "pca_z": {
+  "explained_top16": 0.7486925231869487,
+  "overlap_with_code": 0.46799426795352816,
+  "code_explained": 0.3650685454911898
+ },
+ "pca_d": {
+  "explained_top16": 0.7153019850882033,
+  "overlap_with_code": 0.5425316786690704,
+  "code_explained": 0.4156894308340946
+ }
+}

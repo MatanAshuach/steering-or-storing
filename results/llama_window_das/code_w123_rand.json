@@ -1,0 +1,24 @@
+{
+ "name": "w123_rand",
+ "positions": [
+  1,
+  2,
+  3
+ ],
+ "rank": 16,
+ "trained": false,
+ "seed": 4246,
+ "dev_iia": 0.0,
+ "selected_epoch": null,
+ "log": [],
+ "n_train": 2124,
+ "n_dev": 235,
+ "orth_err": 5.960464477539062e-07,
+ "zero_reproduces_clean": 1.0,
+ "captured_displacement_share": {
+  "1": 0.008242044151207717,
+  "2": 0.00790649295480983,
+  "3": 0.006805248660918473
+ },
+ "hidden": 2048
+}

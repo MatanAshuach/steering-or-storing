@@ -1,0 +1,5 @@
+{"qid": "valid-479", "uid": "valid-479-E1", "k": 0, "split": "valid", "eps": 0.57, "pgd_steps": 110, "n_cont": 5, "confirmed": true, "rel_norm": 0.5700000280191656, "f_P": 1.22427119117192e-17, "transfer": 0.0}
+{"qid": "valid-365", "uid": "valid-365-E1", "k": 0, "split": "valid", "eps": 1.13, "pgd_steps": 140, "n_cont": 3, "confirmed": true, "rel_norm": 1.0464751904689507, "f_P": 1.655985092193147e-17, "transfer": 0.0}
+{"qid": "test-166", "uid": "test-166-E1", "k": 0, "split": "test", "eps": 1.13, "pgd_steps": 130, "n_cont": 0, "confirmed": true, "rel_norm": 1.129999939183824, "f_P": 1.0809981295775507e-17, "transfer": null}
+{"qid": "test-289", "uid": "test-289-E1", "k": 0, "split": "test", "eps": null, "pgd_steps": 140, "n_cont": 0}
+{"qid": "valid-414", "uid": "valid-414-E1", "k": 0, "split": "valid", "eps": 0.8, "pgd_steps": 125, "n_cont": 4, "confirmed": true, "rel_norm": 0.7999999866894636, "f_P": 1.3385936118798221e-17, "transfer": 0.0}

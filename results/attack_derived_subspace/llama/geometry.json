@@ -1,0 +1,29 @@
+{
+ "model": "llama",
+ "n_attacks": 192,
+ "atk": {
+  "n": 192,
+  "energy_captured": 0.45734590261474445,
+  "overlap_with_das": 0.36606035195252706
+ },
+ "atk_test": {
+  "n": 134,
+  "energy_captured": 0.48641072861415213,
+  "overlap_with_das": 0.3288107229236875
+ },
+ "atk_valid": {
+  "n": 58,
+  "energy_captured": 0.5871414353101178,
+  "overlap_with_das": 0.2526258638547678
+ },
+ "atk_test_vs_valid_overlap": 0.3452302804293951,
+ "pca_source": "attack_derived_subspace/pca/llama/pca_bases.pt",
+ "pca_z": {
+  "overlap_with_das": 0.5295994469172411,
+  "overlap_with_atk": 0.16206208167587402
+ },
+ "pca_d": {
+  "overlap_with_das": 0.6049782772538927,
+  "overlap_with_atk": 0.1596778793036432
+ }
+}

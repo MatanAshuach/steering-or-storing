@@ -1,0 +1,16 @@
+{
+ "model": "gpt2",
+ "t": 2,
+ "n_pairs": 2178,
+ "n_questions": 2178,
+ "pca_z": {
+  "explained_top16": 0.6352934295636194,
+  "overlap_with_code": 0.3996770778758812,
+  "code_explained": 0.23432294628190795
+ },
+ "pca_d": {
+  "explained_top16": 0.6186826135917041,
+  "overlap_with_code": 0.4911777870029346,
+  "code_explained": 0.28769254651327136
+ }
+}

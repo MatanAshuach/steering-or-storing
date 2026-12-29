@@ -1,0 +1,29 @@
+{
+ "model": "gpt2",
+ "n_attacks": 198,
+ "atk": {
+  "n": 198,
+  "energy_captured": 0.5991899165996343,
+  "overlap_with_das": 0.5588729714030252
+ },
+ "atk_test": {
+  "n": 132,
+  "energy_captured": 0.6218381186906033,
+  "overlap_with_das": 0.5249687819364223
+ },
+ "atk_valid": {
+  "n": 66,
+  "energy_captured": 0.6843077758398087,
+  "overlap_with_das": 0.4687989247370581
+ },
+ "atk_test_vs_valid_overlap": 0.5980361658864339,
+ "pca_source": "variance_subspaces/gpt2/pca_bases.pt",
+ "pca_z": {
+  "overlap_with_das": 0.3996770778758812,
+  "overlap_with_atk": 0.24726693853108067
+ },
+ "pca_d": {
+  "overlap_with_das": 0.4911777870029346,
+  "overlap_with_atk": 0.2794223718778848
+ }
+}

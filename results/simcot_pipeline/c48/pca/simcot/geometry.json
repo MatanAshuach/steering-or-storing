@@ -1,0 +1,16 @@
+{
+ "model": "simcot",
+ "t": 1,
+ "n_pairs": 2327,
+ "n_questions": 2327,
+ "pca_z": {
+  "explained_top16": 0.6854767887913604,
+  "overlap_with_code": 0.3179904089074744,
+  "code_explained": 0.215227937666467
+ },
+ "pca_d": {
+  "explained_top16": 0.6869977971369051,
+  "overlap_with_code": 0.5067555189134079,
+  "code_explained": 0.38789329918270354
+ }
+}

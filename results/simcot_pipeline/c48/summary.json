@@ -1,0 +1,81 @@
+{
+ "simcot": {
+  "n_pairs": 258,
+  "n_questions": 258,
+  "iia": {
+   "das": 0.3875968992248062,
+   "atk": 0.2364341085271318,
+   "atk_test": 0.22093023255813954,
+   "atk_valid": 0.10077519379844961,
+   "pca_d": 0.3023255813953488,
+   "pca_z": 0.15891472868217055,
+   "rand": 0.002325581395348837
+  },
+  "recovery_atk_over_das": 0.61,
+  "geometry": {
+   "model": "simcot",
+   "n_attacks": 236,
+   "atk": {
+    "n": 236,
+    "energy_captured": 0.4437985252375251,
+    "overlap_with_das": 0.4047890330791887
+   },
+   "atk_test": {
+    "n": 163,
+    "energy_captured": 0.46369597368038973,
+    "overlap_with_das": 0.3846932217329455
+   },
+   "atk_valid": {
+    "n": 73,
+    "energy_captured": 0.5475803627805377,
+    "overlap_with_das": 0.2933051052806631
+   },
+   "atk_test_vs_valid_overlap": 0.4865057496588583,
+   "pca_source": "simcot_pipeline/c48/pca/simcot/pca_bases.pt",
+   "pca_z": {
+    "overlap_with_das": 0.3179904089074744,
+    "overlap_with_atk": 0.12522030693268538
+   },
+   "pca_d": {
+    "overlap_with_das": 0.5067555189134079,
+    "overlap_with_atk": 0.16864288772914204
+   }
+  },
+  "hypotheses": {
+   "C48-H1: IIA(atk) > IIA(random)": {
+    "n": 258,
+    "n_test": 129,
+    "n_valid": 129,
+    "mean": 0.23410852713178293,
+    "median": 0.0,
+    "ci": [
+     0.18527131782945735,
+     0.28604651162790695
+    ],
+    "mean_test": 0.289922480620155,
+    "mean_valid": 0.17829457364341086,
+    "p": 4.594627435778562e-15,
+    "p_reversed": 0.9999999999999954,
+    "verdict": "STRONG",
+    "p_holm": 9.189254871557125e-15
+   },
+   "C48-H2: IIA(atk) > IIA(pca_d)": {
+    "n": 258,
+    "n_test": 129,
+    "n_valid": 129,
+    "mean": -0.06589147286821706,
+    "median": 0.0,
+    "ci": [
+     -0.10465116279069768,
+     -0.031007751937984496
+    ],
+    "mean_test": -0.06201550387596899,
+    "mean_valid": -0.06976744186046512,
+    "p": 0.9995120763778687,
+    "p_reversed": 0.0005592107772827148,
+    "verdict": "REVERSED",
+    "p_holm": 0.9995120763778687
+   }
+  }
+ }
+}

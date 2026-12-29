@@ -1,0 +1,41 @@
+{
+ "name": "t1",
+ "positions": [
+  1
+ ],
+ "rank": 16,
+ "trained": true,
+ "seed": null,
+ "dev_iia": 0.2425531914893617,
+ "selected_epoch": 4,
+ "log": [
+  {
+   "epoch": 1,
+   "train_loss": 2.3445222716589775,
+   "dev_iia": 0.2127659574468085
+  },
+  {
+   "epoch": 2,
+   "train_loss": 1.540807314244934,
+   "dev_iia": 0.2297872340425532
+  },
+  {
+   "epoch": 3,
+   "train_loss": 1.4516739487234038,
+   "dev_iia": 0.23829787234042554
+  },
+  {
+   "epoch": 4,
+   "train_loss": 1.425263208584341,
+   "dev_iia": 0.2425531914893617
+  }
+ ],
+ "n_train": 2124,
+ "n_dev": 235,
+ "orth_err": 5.364418029785156e-07,
+ "zero_reproduces_clean": 1.0,
+ "captured_displacement_share": {
+  "1": 0.29727227691915914
+ },
+ "hidden": 2048
+}

@@ -1,0 +1,22 @@
+{
+ "model": "gpt2_coconut",
+ "split": "test",
+ "both_correct": 247,
+ "units": 62,
+ "attacked": 62,
+ "S1_fail": 0,
+ "S2_fail": 0,
+ "locs": [
+  "th1",
+  "th2",
+  "th3",
+  "th4",
+  "th5",
+  "th6",
+  "th_all",
+  "in_op",
+  "in_ctx",
+  "in_start"
+ ],
+ "minutes": 299.4
+}

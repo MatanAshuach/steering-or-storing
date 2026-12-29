@@ -1,0 +1,155 @@
+{
+ "gates": {
+  "G0_native_agreement": 1.0,
+  "G1_zero_is_clean": 1.0,
+  "G2_orthonormal": true,
+  "G3_construction_max_err": 2.7399376677934094e-14,
+  "G4_subspace_valid": true
+ },
+ "hypotheses": {
+  "C27-H1: attack energy share in the value code > random 16-dim": {
+   "n": 192,
+   "n_test": 134,
+   "n_valid": 58,
+   "mean": 0.18467925099549945,
+   "median": 0.17763389046581743,
+   "ci": [
+    0.1751976470251454,
+    0.19442082218737025
+   ],
+   "mean_test": 0.18299761957709343,
+   "mean_valid": 0.18856439944492048,
+   "p": 1.4715885441651839e-33,
+   "p_reversed": 1.0,
+   "verdict": "STRONG",
+   "p_holm": 4.414765632495552e-33
+  },
+  "C27-H2: removing random 16-dim keeps the attack more than removing the code": {
+   "n": 192,
+   "n_test": 134,
+   "n_valid": 58,
+   "mean": 0.640625,
+   "ci": [
+    0.578125,
+    0.7083333333333334
+   ],
+   "mean_test": 0.6791044776119403,
+   "mean_valid": 0.5517241379310345,
+   "rate_a": 0.90625,
+   "rate_b": 0.265625,
+   "discordant": [
+    123,
+    0
+   ],
+   "p": 9.4039548065783e-38,
+   "p_reversed": 1.0,
+   "verdict": "STRONG",
+   "p_holm": 3.76158192263132e-37
+  },
+  "C27-H3: energy-matched removal keeps the attack more than code removal (both at full norm)": {
+   "n": 192,
+   "n_test": 134,
+   "n_valid": 58,
+   "mean": 0.06250000000000006,
+   "ci": [
+    0.03125,
+    0.09895833333333333
+   ],
+   "mean_test": 0.07462686567164184,
+   "mean_valid": 0.03448275862068961,
+   "rate_a": 0.5520833333333334,
+   "rate_b": 0.4895833333333333,
+   "discordant": [
+    12,
+    0
+   ],
+   "p": 0.000244140625,
+   "p_reversed": 1.0,
+   "verdict": "STRONG",
+   "p_holm": 0.00048828125
+  },
+  "C27-H4: swap_V2 yields V2's answer more than swap_rand": {
+   "n": 151,
+   "n_test": 103,
+   "n_valid": 48,
+   "mean": 0.006622516556291391,
+   "ci": [
+    0.0,
+    0.019867549668874173
+   ],
+   "mean_test": 0.009708737864077669,
+   "mean_valid": 0.0,
+   "rate_a": 0.006622516556291391,
+   "rate_b": 0.0,
+   "discordant": [
+    1,
+    0
+   ],
+   "p": 0.5,
+   "p_reversed": 1.0,
+   "verdict": "NOT SUPPORTED",
+   "p_holm": 0.5
+  }
+ },
+ "descriptive": {
+  "das": {
+   "t_star": 1,
+   "selection": {
+    "1": 0.11063829787234042,
+    "2": 0.08936170212765958,
+    "3": 0.059574468085106386,
+    "4": 0.02127659574468085,
+    "5": 0.00851063829787234,
+    "6": 0.00425531914893617
+   },
+   "dev_iia": 0.25957446808510637,
+   "random_dev_iia": 0.0,
+   "n_train": 2124,
+   "n_dev": 235,
+   "hidden": 2048
+  },
+  "units": [
+   {
+    "split": "test",
+    "both_correct": 248,
+    "E1": 134,
+    "native_agreement_first60": 1.0
+   },
+   {
+    "split": "valid",
+    "both_correct": 112,
+    "E1": 58,
+    "native_agreement_first60": 1.0
+   }
+  ],
+  "attacked": 192,
+  "attack_success": 1.0,
+  "causal_E1": 192,
+  "median_eps": 0.28,
+  "median_f_P": 0.18528735660103401,
+  "median_f_Pr": 0.007140938140311614,
+  "target_rates": {
+   "full": 1.0,
+   "P": 0.0,
+   "notP": 0.265625,
+   "Pr": 0.0,
+   "notPr": 0.90625
+  },
+  "controls_feasible": {
+   "notP_rescaled": 0.4895833333333333,
+   "em_rand": 0.296875,
+   "em_pca": 0.2604166666666667,
+   "em_rand_rescaled": 0.5520833333333334,
+   "em_pca_rescaled": 0.4791666666666667
+  },
+  "swap_n": 151,
+  "swap_V2_hit": {
+   "swap_V2": 0.006622516556291391,
+   "swap_V1": 0.006622516556291391,
+   "swap_rand": 0.0,
+   "codeV2_only": 0.0,
+   "das_V2": 0.33112582781456956
+  },
+  "swap_V2_gives_V1": 0.37748344370860926
+ }
+}

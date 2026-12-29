@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.log
+logs/
+nohup*
+*.nohup
+*.tmp
+.ipynb_checkpoints/
+# model checkpoints are downloaded, not versioned
+**/checkpoints/

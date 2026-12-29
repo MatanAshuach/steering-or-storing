@@ -1,0 +1,239 @@
+{
+ "gpt2": {
+  "n_pairs": 241,
+  "n_questions": 241,
+  "iia": {
+   "das": 0.8174273858921162,
+   "atk": 0.6887966804979253,
+   "atk_test": 0.6514522821576764,
+   "atk_valid": 0.5103734439834025,
+   "pca_d": 0.5477178423236515,
+   "pca_z": 0.37344398340248963,
+   "rand": 0.0
+  },
+  "recovery_atk_over_das": 0.8426395939086294,
+  "geometry": {
+   "model": "gpt2",
+   "n_attacks": 198,
+   "atk": {
+    "n": 198,
+    "energy_captured": 0.5991899165996343,
+    "overlap_with_das": 0.5588729714030252
+   },
+   "atk_test": {
+    "n": 132,
+    "energy_captured": 0.6218381186906033,
+    "overlap_with_das": 0.5249687819364223
+   },
+   "atk_valid": {
+    "n": 66,
+    "energy_captured": 0.6843077758398087,
+    "overlap_with_das": 0.4687989247370581
+   },
+   "atk_test_vs_valid_overlap": 0.5980361658864339,
+   "pca_source": "variance_subspaces/gpt2/pca_bases.pt",
+   "pca_z": {
+    "overlap_with_das": 0.3996770778758812,
+    "overlap_with_atk": 0.24726693853108067
+   },
+   "pca_d": {
+    "overlap_with_das": 0.4911777870029346,
+    "overlap_with_atk": 0.2794223718778848
+   }
+  },
+  "hypotheses": {
+   "C48-H1: IIA(atk) > IIA(random)": {
+    "n": 241,
+    "n_test": 120,
+    "n_valid": 121,
+    "mean": 0.6887966804979253,
+    "median": 1.0,
+    "ci": [
+     0.6307053941908713,
+     0.7427385892116183
+    ],
+    "mean_test": 0.6583333333333333,
+    "mean_valid": 0.71900826446281,
+    "p": 2.765897424883424e-38,
+    "p_reversed": 1.0,
+    "verdict": "STRONG",
+    "p_holm": 5.531794849766848e-38
+   },
+   "C48-H2: IIA(atk) > IIA(pca_d)": {
+    "n": 241,
+    "n_test": 120,
+    "n_valid": 121,
+    "mean": 0.14107883817427386,
+    "median": 0.0,
+    "ci": [
+     0.07883817427385892,
+     0.1991701244813278
+    ],
+    "mean_test": 0.15833333333333333,
+    "mean_valid": 0.12396694214876033,
+    "p": 4.0143209986474305e-06,
+    "p_reversed": 0.9999959856790014,
+    "verdict": "STRONG",
+    "p_holm": 4.0143209986474305e-06
+   }
+  }
+ },
+ "codi": {
+  "n_pairs": 265,
+  "n_questions": 265,
+  "iia": {
+   "das": 0.32452830188679244,
+   "atk": 0.09433962264150944,
+   "atk_test": 0.052830188679245285,
+   "atk_valid": 0.03773584905660377,
+   "pca_d": 0.10566037735849057,
+   "pca_z": 0.07547169811320754,
+   "rand": 0.0
+  },
+  "recovery_atk_over_das": 0.29069767441860467,
+  "geometry": {
+   "model": "codi",
+   "n_attacks": 257,
+   "atk": {
+    "n": 257,
+    "energy_captured": 0.48877007649316107,
+    "overlap_with_das": 0.3710192604162525
+   },
+   "atk_test": {
+    "n": 178,
+    "energy_captured": 0.5032402171609088,
+    "overlap_with_das": 0.3437367299739841
+   },
+   "atk_valid": {
+    "n": 79,
+    "energy_captured": 0.5887314909496416,
+    "overlap_with_das": 0.3014264955388347
+   },
+   "atk_test_vs_valid_overlap": 0.5587033449656175,
+   "pca_source": "variance_subspaces/codi/pca_bases.pt",
+   "pca_z": {
+    "overlap_with_das": 0.46799426795352816,
+    "overlap_with_atk": 0.17201073074294174
+   },
+   "pca_d": {
+    "overlap_with_das": 0.5425316786690704,
+    "overlap_with_atk": 0.17842741199120343
+   }
+  },
+  "hypotheses": {
+   "C48-H1: IIA(atk) > IIA(random)": {
+    "n": 265,
+    "n_test": 132,
+    "n_valid": 133,
+    "mean": 0.09433962264150944,
+    "median": 0.0,
+    "ci": [
+     0.06037735849056604,
+     0.1320754716981132
+    ],
+    "mean_test": 0.08333333333333333,
+    "mean_valid": 0.10526315789473684,
+    "p": 2.9802322387695312e-08,
+    "p_reversed": 1.0,
+    "verdict": "STRONG",
+    "p_holm": 5.960464477539063e-08
+   },
+   "C48-H2: IIA(atk) > IIA(pca_d)": {
+    "n": 265,
+    "n_test": 132,
+    "n_valid": 133,
+    "mean": -0.011320754716981131,
+    "median": 0.0,
+    "ci": [
+     -0.03773584905660377,
+     0.01509433962264151
+    ],
+    "mean_test": -0.015151515151515152,
+    "mean_valid": -0.007518796992481203,
+    "p": 0.79345703125,
+    "p_reversed": 0.232421875,
+    "verdict": "NOT SUPPORTED",
+    "p_holm": 0.79345703125
+   }
+  }
+ },
+ "llama": {
+  "n_pairs": 235,
+  "n_questions": 235,
+  "iia": {
+   "das": 0.25957446808510637,
+   "atk": 0.01702127659574468,
+   "atk_test": 0.01276595744680851,
+   "atk_valid": 0.00425531914893617,
+   "pca_d": 0.10212765957446808,
+   "pca_z": 0.09787234042553192,
+   "rand": 0.0
+  },
+  "recovery_atk_over_das": 0.06557377049180328,
+  "geometry": {
+   "model": "llama",
+   "n_attacks": 192,
+   "atk": {
+    "n": 192,
+    "energy_captured": 0.45734590261474445,
+    "overlap_with_das": 0.36606035195252706
+   },
+   "atk_test": {
+    "n": 134,
+    "energy_captured": 0.48641072861415213,
+    "overlap_with_das": 0.3288107229236875
+   },
+   "atk_valid": {
+    "n": 58,
+    "energy_captured": 0.5871414353101178,
+    "overlap_with_das": 0.2526258638547678
+   },
+   "atk_test_vs_valid_overlap": 0.3452302804293951,
+   "pca_source": "attack_derived_subspace/pca/llama/pca_bases.pt",
+   "pca_z": {
+    "overlap_with_das": 0.5295994469172411,
+    "overlap_with_atk": 0.16206208167587402
+   },
+   "pca_d": {
+    "overlap_with_das": 0.6049782772538927,
+    "overlap_with_atk": 0.1596778793036432
+   }
+  },
+  "hypotheses": {
+   "C48-H1: IIA(atk) > IIA(random)": {
+    "n": 235,
+    "n_test": 117,
+    "n_valid": 118,
+    "mean": 0.01702127659574468,
+    "median": 0.0,
+    "ci": [
+     0.00425531914893617,
+     0.03404255319148936
+    ],
+    "mean_test": 0.02564102564102564,
+    "mean_valid": 0.00847457627118644,
+    "p": 0.0625,
+    "p_reversed": 1.0,
+    "verdict": "PARTIAL",
+    "p_holm": 0.125
+   },
+   "C48-H2: IIA(atk) > IIA(pca_d)": {
+    "n": 235,
+    "n_test": 117,
+    "n_valid": 118,
+    "mean": -0.0851063829787234,
+    "median": 0.0,
+    "ci": [
+     -0.12340425531914893,
+     -0.05106382978723404
+    ],
+    "mean_test": -0.09401709401709402,
+    "mean_valid": -0.07627118644067797,
+    "p": 1.0,
+    "p_reversed": 9.5367431640625e-07,
+    "verdict": "REVERSED",
+    "p_holm": 1.0
+   }
+  }
+ }
+}

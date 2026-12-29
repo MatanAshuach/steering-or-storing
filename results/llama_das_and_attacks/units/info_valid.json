@@ -1,0 +1,6 @@
+{
+ "split": "valid",
+ "both_correct": 112,
+ "E1": 58,
+ "native_agreement_first60": 1.0
+}

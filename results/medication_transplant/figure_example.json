@@ -1,0 +1,130 @@
+{
+ "receiver": {
+  "idx": 334395,
+  "qQ": "A nurse needs to provide a child with some syrup, and she knows that she cannot give the same amount as she would to an adult. The instructions say that for every kilogram of the child's weight, 7 ml of syrup should be given. The child weighs 20 kilograms and the full dose has to be handed in 4 equal servings. How many ml will each part of the dose be?",
+  "qE": "A nurse needs to provide a child with some syrup, and she knows that she cannot give the same amount as she would to an adult. The instructions say that for every kilogram of the child's weight, 4 ml of syrup should be given. The child weighs 20 kilograms and the full dose has to be handed in 4 equal servings. How many ml will each part of the dose be?",
+  "ans_old": "35",
+  "ans_new": "20",
+  "v_old": "140",
+  "v_new": "80",
+  "new_num": "4",
+  "step2": "<<140/4=35>>",
+  "child": true,
+  "alt": [
+   {
+    "idx": 96326,
+    "side": "E",
+    "q": "Terry drives at a speed of 40 miles per hour. He drives daily forth and back from his home to his workplace which is 40 miles away from his home. How many hours does Terry spend driving from home to the workplace and then back?",
+    "v": "80",
+    "ans": "2",
+    "ops": [
+     "40",
+     "2"
+    ]
+   },
+   {
+    "idx": 160015,
+    "side": "E",
+    "q": "A delivery truck is filled with 8 boxes. Each box has 10 bottles of shampoo. Each bottle of shampoo is sold for $10. If the truck driver was able to sell all of the bottles, how much money did he earn?",
+    "v": "80",
+    "ans": "800",
+    "ops": [
+     "8",
+     "10"
+    ]
+   },
+   {
+    "idx": 284604,
+    "side": "E",
+    "q": "A coffee shop tallied their sales for the day. They sold 16 cups of latte at $5 each, 10 cups of black coffee at $2 each, and 15 cups of cappuccino at $4 each. In dollars, how much revenue did the coffee shop make in a day?",
+    "v": "80",
+    "ans": "160",
+    "ops": [
+     "16",
+     "5"
+    ]
+   },
+   {
+    "idx": 312986,
+    "side": "Q",
+    "q": "Robert has half the number of basketball cards Ryan has. And Ryan has 20 more cards than Richie. If Richie has 60 cards, how many basketball cards does Robert have?",
+    "v": "80",
+    "ans": "40",
+    "ops": [
+     "60",
+     "20"
+    ]
+   }
+  ],
+  "same": [
+   {
+    "idx": 16661,
+    "side": "Q",
+    "q": "There is a basket containing 75 blue marbles and 65 red marbles. If Jake picks 10 blue marbles and 15 red marbles at random, how many marbles are left in the basket?",
+    "v": "140",
+    "ans": "115",
+    "ops": [
+     "75",
+     "65"
+    ]
+   },
+   {
+    "idx": 61314,
+    "side": "Q",
+    "q": "A book store sells 10 books a day at $15 each. How much revenue does the store generate in two weeks?",
+    "v": "140",
+    "ans": "2100",
+    "ops": [
+     "10",
+     "14"
+    ]
+   },
+   {
+    "idx": 328370,
+    "side": "E",
+    "q": "Lucy and her colleagues had a reading challenge to promote book culture. Lucy read 35 pages more than her colleague, John, who read 105 pages. What was the total number of pages the two read together?",
+    "v": "140",
+    "ans": "245",
+    "ops": [
+     "105",
+     "35"
+    ]
+   },
+   {
+    "idx": 331899,
+    "side": "Q",
+    "q": "John bought 7 shirts at $20 each and 5 pants at $30 each for his summer wardrobe. He used a $300 gift card to pay. How much was left in his gift card after the purchase?",
+    "v": "140",
+    "ans": "10",
+    "ops": [
+     "7",
+     "20"
+    ]
+   }
+  ]
+ },
+ "donor": {
+  "idx": 96326,
+  "side": "E",
+  "q": "Terry drives at a speed of 40 miles per hour. He drives daily forth and back from his home to his workplace which is 40 miles away from his home. How many hours does Terry spend driving from home to the workplace and then back?",
+  "v": "80",
+  "ans": "2",
+  "ops": [
+   "40",
+   "2"
+  ]
+ },
+ "preds": {
+  "das": "20",
+  "atk": "20",
+  "rand0": "35",
+  "rand1": "35",
+  "rand2": "35",
+  "rand3": "35",
+  "rand4": "35",
+  "full": "20"
+ },
+ "das_compose_rate": 1.0,
+ "n_qualifying": 52,
+ "n_child_qualifying": 2
+}

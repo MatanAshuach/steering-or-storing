@@ -1,0 +1,29 @@
+{
+ "model": "codi",
+ "n_attacks": 257,
+ "atk": {
+  "n": 257,
+  "energy_captured": 0.48877007649316107,
+  "overlap_with_das": 0.3710192604162525
+ },
+ "atk_test": {
+  "n": 178,
+  "energy_captured": 0.5032402171609088,
+  "overlap_with_das": 0.3437367299739841
+ },
+ "atk_valid": {
+  "n": 79,
+  "energy_captured": 0.5887314909496416,
+  "overlap_with_das": 0.3014264955388347
+ },
+ "atk_test_vs_valid_overlap": 0.5587033449656175,
+ "pca_source": "variance_subspaces/codi/pca_bases.pt",
+ "pca_z": {
+  "overlap_with_das": 0.46799426795352816,
+  "overlap_with_atk": 0.17201073074294174
+ },
+ "pca_d": {
+  "overlap_with_das": 0.5425316786690704,
+  "overlap_with_atk": 0.17842741199120343
+ }
+}

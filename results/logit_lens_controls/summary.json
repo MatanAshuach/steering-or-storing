@@ -1,0 +1,335 @@
+{
+ "gates": {
+  "C21": {
+   "questions": 70,
+   "G0_tap_max": 2.421594672341598e-06,
+   "G0_min_positions": 2,
+   "argmax_ok_rate": 1.0,
+   "n_number_ids": 1691,
+   "G1_fail": [],
+   "G1_max": 0.0011659852493892233,
+   "G3_share_max": 0.0,
+   "G3_orth_max": 5.10702591327572e-15,
+   "G3_code_max": 3.6119797080355103e-16,
+   "G0_pass": true,
+   "G3_pass": true,
+   "G2_acceptance_agree": 1.0,
+   "G2_share_maxdiff": 0.030951579869494733
+  },
+  "A2": {
+   "questions": 60,
+   "G0_tap_max": 2.236466798422043e-06,
+   "G0_min_positions": 2,
+   "argmax_ok_rate": 1.0,
+   "n_number_ids": 1691,
+   "G1_fail": [],
+   "G1_max": 0.009395056663750297,
+   "G3_share_max": 0.0,
+   "G3_orth_max": 6.439293542825908e-15,
+   "G3_code_max": 6.634127811312044e-16,
+   "G0_pass": true,
+   "G3_pass": true,
+   "G2_acceptance_agree": 1.0,
+   "G2_share_maxdiff": 0.03555916965429949
+  },
+  "L1": {
+   "questions": 60,
+   "G0_tap_max": 2.123671038134489e-06,
+   "G0_min_positions": 2,
+   "argmax_ok_rate": 1.0,
+   "n_number_ids": 1110,
+   "G1_fail": [],
+   "G1_max": 0.002504148271992786,
+   "G3_share_max": 0.0,
+   "G3_orth_max": 6.661338147750939e-15,
+   "G3_code_max": 5.281690883263135e-16,
+   "G0_pass": true,
+   "G3_pass": true,
+   "G2_acceptance_agree": 0.9761904761904762,
+   "G2_share_maxdiff": 0.024220107615772535
+  }
+ },
+ "hypotheses": {
+  "C55-HA C21 (GPT-2 Coconut, t2): log number-logit gain, DAS over hidden-matched controls > 0": {
+   "n": 67,
+   "n_test": 46,
+   "n_valid": 21,
+   "mean": 0.032959180556581084,
+   "median": 0.048530434049490076,
+   "ci": [
+    -0.020568923244861384,
+    0.08566383916029974
+   ],
+   "mean_test": 0.012519999142042404,
+   "mean_valid": 0.0777307207979515,
+   "p": 0.0846801687364992,
+   "p_reversed": 0.9153198312635008,
+   "verdict": "NOT SUPPORTED",
+   "p_holm": 0.1693603374729984
+  },
+  "C55-HB C21 (GPT-2 Coconut, t2): excess over number-logit-matched controls > 0": {
+   "n": 69,
+   "n_test": 48,
+   "n_valid": 21,
+   "mean": 0.2735656032483185,
+   "median": 0.27720553096889144,
+   "ci": [
+    0.24311819419001499,
+    0.3025643461731255
+   ],
+   "mean_test": 0.2802286983270852,
+   "mean_valid": 0.25833567163970883,
+   "p": 6.237899856367084e-13,
+   "p_reversed": 0.9999999999993762,
+   "verdict": "STRONG",
+   "p_holm": 3.118949928183542e-12
+  },
+  "C55-HA A2 (CODI-GPT-2, t5): log number-logit gain, DAS over hidden-matched controls > 0": {
+   "n": 60,
+   "n_test": 44,
+   "n_valid": 16,
+   "mean": 0.07054891674256002,
+   "median": 0.09544174578204176,
+   "ci": [
+    0.009685599683479087,
+    0.13570972359269898
+   ],
+   "mean_test": 0.04626358232150167,
+   "mean_valid": 0.13733358640047053,
+   "p": 0.017627449214926455,
+   "p_reversed": 0.9823725507850736,
+   "verdict": "PARTIAL",
+   "p_holm": 0.052882347644779365
+  },
+  "C55-HB A2 (CODI-GPT-2, t5): excess over number-logit-matched controls > 0": {
+   "n": 60,
+   "n_test": 44,
+   "n_valid": 16,
+   "mean": 0.13634539520682507,
+   "median": 0.14051852139060958,
+   "ci": [
+    0.11991087834935493,
+    0.1538271172847365
+   ],
+   "mean_test": 0.14081032715642547,
+   "mean_valid": 0.124066832345424,
+   "p": 1.0488314032044358e-11,
+   "p_reversed": 0.9999999999895117,
+   "verdict": "STRONG",
+   "p_holm": 4.195325612817743e-11
+  },
+  "C55-HA L1 (Llama-3.2-1B Coconut, t1): log number-logit gain, DAS over hidden-matched controls > 0": {
+   "n": 41,
+   "n_test": 31,
+   "n_valid": 10,
+   "mean": 0.029340355098616558,
+   "median": 0.05181758331945537,
+   "ci": [
+    -0.030448169182404727,
+    0.09179347695440003
+   ],
+   "mean_test": 0.014312388597180379,
+   "mean_valid": 0.07592705125306871,
+   "p": 0.1486414401483671,
+   "p_reversed": 0.8543444618298963,
+   "verdict": "NOT SUPPORTED",
+   "p_holm": 0.1693603374729984
+  },
+  "C55-HB L1 (Llama-3.2-1B Coconut, t1): excess over number-logit-matched controls > 0": {
+   "n": 47,
+   "n_test": 34,
+   "n_valid": 13,
+   "mean": 0.08998216750380021,
+   "median": 0.0770476452031109,
+   "ci": [
+    0.0726801269049067,
+    0.10789278695506992
+   ],
+   "mean_test": 0.08921001862573996,
+   "mean_valid": 0.09200163380026541,
+   "p": 4.973799150320701e-13,
+   "p_reversed": 0.9999999999996092,
+   "verdict": "STRONG",
+   "p_holm": 2.9842794901924208e-12
+  }
+ },
+ "descriptive": {
+  "C21": {
+   "label": "GPT-2 Coconut, t2",
+   "stageA": {
+    "n": 67,
+    "excluded_rebuild_lt2": 0,
+    "gain_ratio_num_geomean": 1.0335083511446015,
+    "log_gain_ratio_all": {
+     "mean": -0.009741143013934103,
+     "ci": [
+      -0.06539006229670484,
+      0.04793941557327397
+     ],
+     "n": 67
+    },
+    "excess_hidden_rebuilt": {
+     "mean": 0.271472567602317,
+     "ci": [
+      0.24019171569577522,
+      0.3031421133544496
+     ],
+     "n": 67
+    },
+    "target_margin_share_das_minus_ctrl": {
+     "mean": 0.04435847859912739,
+     "ci": [
+      0.02047319146508584,
+      0.06686196820759119
+     ],
+     "n": 67
+    }
+   },
+   "stageB": {
+    "questions": 70,
+    "feasible": 69,
+    "model_ok": 70,
+    "accepted_draws": 1103,
+    "draws": 1120,
+    "included": 69,
+    "mean_f_das": 0.3867472082487327,
+    "mean_f_num_ctrl": 0.11318160500041427,
+    "ratio_of_means": 3.417050043134811,
+    "hidden_gain_ratio_of_num_ctrl_geomean": 0.852570978198612
+   },
+   "excess_num_minus_hidden": {
+    "n": 67,
+    "n_test": 46,
+    "n_valid": 21,
+    "mean": 0.0037520553792579803,
+    "median": -0.0003151806251269207,
+    "ci": [
+     -0.0034327771176130904,
+     0.011355612809491697
+    ],
+    "mean_test": 0.002933113269665052,
+    "mean_valid": 0.005545928571699635,
+    "p": 0.6172640355003423,
+    "verdict": "NO DIFFERENCE DETECTED"
+   }
+  },
+  "A2": {
+   "label": "CODI-GPT-2, t5",
+   "stageA": {
+    "n": 60,
+    "excluded_rebuild_lt2": 0,
+    "gain_ratio_num_geomean": 1.0730970605595083,
+    "log_gain_ratio_all": {
+     "mean": 0.09057992603082506,
+     "ci": [
+      0.028021274921214524,
+      0.15150141614429316
+     ],
+     "n": 60
+    },
+    "excess_hidden_rebuilt": {
+     "mean": 0.1422792889953778,
+     "ci": [
+      0.12481309991039717,
+      0.16046449522080222
+     ],
+     "n": 60
+    },
+    "target_margin_share_das_minus_ctrl": {
+     "mean": 0.02784056880117647,
+     "ci": [
+      0.014271004774311483,
+      0.04124650870816582
+     ],
+     "n": 60
+    }
+   },
+   "stageB": {
+    "questions": 60,
+    "feasible": 60,
+    "model_ok": 60,
+    "accepted_draws": 924,
+    "draws": 960,
+    "included": 60,
+    "mean_f_das": 0.19847860968513872,
+    "mean_f_num_ctrl": 0.06213321447831366,
+    "ratio_of_means": 3.194404335130829,
+    "hidden_gain_ratio_of_num_ctrl_geomean": 1.2411457926071745
+   },
+   "excess_num_minus_hidden": {
+    "n": 60,
+    "n_test": 44,
+    "n_valid": 16,
+    "mean": -0.005933893788552732,
+    "median": -0.005590796761397149,
+    "ci": [
+     -0.010457954437227237,
+     -0.0018016466793755702
+    ],
+    "mean_test": -0.00731512880081129,
+    "mean_valid": -0.0021354975048416915,
+    "p": 0.0128383632104671,
+    "verdict": "DIFFERENCE DETECTED (negative)"
+   }
+  },
+  "L1": {
+   "label": "Llama-3.2-1B Coconut, t1",
+   "stageA": {
+    "n": 41,
+    "excluded_rebuild_lt2": 1,
+    "gain_ratio_num_geomean": 1.0297750240163595,
+    "log_gain_ratio_all": {
+     "mean": 0.02848460172480997,
+     "ci": [
+      -0.05147599020170791,
+      0.11155486922065098
+     ],
+     "n": 41
+    },
+    "excess_hidden_rebuilt": {
+     "mean": 0.08500224136904883,
+     "ci": [
+      0.06372280993659749,
+      0.10581616668085468
+     ],
+     "n": 41
+    },
+    "target_margin_share_das_minus_ctrl": {
+     "mean": 0.019537044633013357,
+     "ci": [
+      -0.002996810814403592,
+      0.04070446287057752
+     ],
+     "n": 41
+    }
+   },
+   "stageB": {
+    "questions": 60,
+    "feasible": 60,
+    "model_ok": 60,
+    "accepted_draws": 667,
+    "draws": 960,
+    "included": 47,
+    "mean_f_das": 0.1908832042488089,
+    "mean_f_num_ctrl": 0.1009010367450087,
+    "ratio_of_means": 1.8917863523166563,
+    "hidden_gain_ratio_of_num_ctrl_geomean": 0.5753693106234525
+   },
+   "excess_num_minus_hidden": {
+    "n": 37,
+    "n_test": 28,
+    "n_valid": 9,
+    "mean": 0.004825855312818792,
+    "median": 0.009099366667381092,
+    "ci": [
+     -0.0042563451074891885,
+     0.014645852517465896
+    ],
+    "mean_test": 0.001830759627865395,
+    "mean_valid": 0.014143930777118245,
+    "p": 0.3233834899147041,
+    "verdict": "NO DIFFERENCE DETECTED"
+   }
+  }
+ }
+}

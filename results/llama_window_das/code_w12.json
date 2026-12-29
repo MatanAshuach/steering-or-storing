@@ -1,0 +1,43 @@
+{
+ "name": "w12",
+ "positions": [
+  1,
+  2
+ ],
+ "rank": 16,
+ "trained": true,
+ "seed": null,
+ "dev_iia": 0.37872340425531914,
+ "selected_epoch": 2,
+ "log": [
+  {
+   "epoch": 1,
+   "train_loss": 1.7365296715225271,
+   "dev_iia": 0.33617021276595743
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.9500833805707851,
+   "dev_iia": 0.37872340425531914
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.8276655120944629,
+   "dev_iia": 0.37446808510638296
+  },
+  {
+   "epoch": 4,
+   "train_loss": 0.7854138585322673,
+   "dev_iia": 0.37446808510638296
+  }
+ ],
+ "n_train": 2124,
+ "n_dev": 235,
+ "orth_err": 4.76837158203125e-07,
+ "zero_reproduces_clean": 1.0,
+ "captured_displacement_share": {
+  "1": 0.23127457448603028,
+  "2": 0.2402297319370641
+ },
+ "hidden": 2048
+}

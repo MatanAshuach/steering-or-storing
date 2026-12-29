@@ -1,0 +1,41 @@
+{
+ "name": "t1_r32",
+ "positions": [
+  1
+ ],
+ "rank": 32,
+ "trained": true,
+ "seed": null,
+ "dev_iia": 0.30638297872340425,
+ "selected_epoch": 4,
+ "log": [
+  {
+   "epoch": 1,
+   "train_loss": 2.057090358468614,
+   "dev_iia": 0.251063829787234
+  },
+  {
+   "epoch": 2,
+   "train_loss": 1.3210186902245586,
+   "dev_iia": 0.2723404255319149
+  },
+  {
+   "epoch": 3,
+   "train_loss": 1.204844471937526,
+   "dev_iia": 0.28085106382978725
+  },
+  {
+   "epoch": 4,
+   "train_loss": 1.154374301815646,
+   "dev_iia": 0.30638297872340425
+  }
+ ],
+ "n_train": 2124,
+ "n_dev": 235,
+ "orth_err": 2.384185791015625e-07,
+ "zero_reproduces_clean": 1.0,
+ "captured_displacement_share": {
+  "1": 0.34155463859134727
+ },
+ "hidden": 2048
+}

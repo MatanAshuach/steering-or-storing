@@ -1,0 +1,173 @@
+{
+ "gates": {
+  "orth_err_max": 4.76837158203125e-07,
+  "c21_g3": true,
+  "a25_n_scrambled": 545,
+  "a25_size_ok": true,
+  "a25_matches_c40_derangement": true,
+  "a25_no_same_answer": true,
+  "a25_nested": true,
+  "a50_n_scrambled": 1089,
+  "a50_size_ok": true,
+  "a50_matches_c40_derangement": true,
+  "a50_no_same_answer": true,
+  "a50_nested": true,
+  "a75_n_scrambled": 1634,
+  "a75_size_ok": true,
+  "a75_matches_c40_derangement": true,
+  "a75_no_same_answer": true,
+  "a75_nested": true,
+  "b25_n_scrambled": 545,
+  "b25_size_ok": true,
+  "b25_matches_c40_derangement": true,
+  "b25_no_same_answer": true,
+  "b25_nested": true,
+  "b50_n_scrambled": 1089,
+  "b50_size_ok": true,
+  "b50_matches_c40_derangement": true,
+  "b50_no_same_answer": true,
+  "b50_nested": true,
+  "b75_n_scrambled": 1634,
+  "b75_size_ok": true,
+  "b75_matches_c40_derangement": true,
+  "b75_no_same_answer": true,
+  "b75_nested": true,
+  "passed": true
+ },
+ "hypotheses": {
+  "C44-H1: slope of excess-over-own-GM on IIA > 0": {
+   "n": 40,
+   "n_test": 24,
+   "n_valid": 16,
+   "mean": 0.2052835498907181,
+   "median": 0.19372486504089131,
+   "ci": [
+    0.15915447779350167,
+    0.2537504466536731
+   ],
+   "mean_test": 0.22300307696764854,
+   "mean_valid": 0.17870425927532232,
+   "p": 1.2460077414289117e-10,
+   "p_reversed": 0.9999999998999556,
+   "verdict": "STRONG",
+   "p_holm": 1.2460077414289117e-10
+  },
+  "C44-H2: slope of raw energy share on IIA > 0": {
+   "n": 198,
+   "n_test": 132,
+   "n_valid": 66,
+   "mean": 0.22792763821272372,
+   "median": 0.2329968705924293,
+   "ci": [
+    0.2068497426701141,
+    0.24773728615156954
+   ],
+   "mean_test": 0.23307454987931805,
+   "mean_valid": 0.21763381487953504,
+   "p": 4.7907211607989725e-31,
+   "p_reversed": 1.0,
+   "verdict": "STRONG",
+   "p_holm": 9.581442321597945e-31
+  }
+ },
+ "per_subspace": {
+  "seed23": {
+   "p": 0.0,
+   "series": "A",
+   "iia": 0.8215767634854771,
+   "f": 0.38310357540603285,
+   "excess": 0.271489277371419,
+   "n_excess": 38,
+   "overlap": 0.7409431092814925
+  },
+  "a25": {
+   "p": 0.25,
+   "series": "A",
+   "iia": 0.7012448132780082,
+   "f": 0.3348224041553188,
+   "excess": 0.22698252040164107,
+   "n_excess": 40,
+   "overlap": 0.6424030638384125
+  },
+  "a50": {
+   "p": 0.5,
+   "series": "A",
+   "iia": 0.6224066390041494,
+   "f": 0.3065269344877114,
+   "excess": 0.19465009328091226,
+   "n_excess": 40,
+   "overlap": 0.5456905401249429
+  },
+  "a75": {
+   "p": 0.75,
+   "series": "A",
+   "iia": 0.38589211618257263,
+   "f": 0.2760134367971213,
+   "excess": 0.18247176506478938,
+   "n_excess": 40,
+   "overlap": 0.4450688957895333
+  },
+  "scram": {
+   "p": 1.0,
+   "series": "A",
+   "iia": 0.3070539419087137,
+   "f": 0.24988067657946006,
+   "excess": 0.16460281375494398,
+   "n_excess": 40,
+   "overlap": 0.3739526585078841
+  },
+  "seed24": {
+   "p": 0.0,
+   "series": "B",
+   "iia": 0.8132780082987552,
+   "f": 0.3870142189352211,
+   "excess": 0.2769405717311983,
+   "n_excess": 39,
+   "overlap": 0.7712542835806699
+  },
+  "b25": {
+   "p": 0.25,
+   "series": "B",
+   "iia": 0.7012448132780082,
+   "f": 0.3389306420678656,
+   "excess": 0.23825304989607185,
+   "n_excess": 39,
+   "overlap": 0.6427078757538018
+  },
+  "b50": {
+   "p": 0.5,
+   "series": "B",
+   "iia": 0.5311203319502075,
+   "f": 0.29699282301127033,
+   "excess": 0.18954168510240826,
+   "n_excess": 40,
+   "overlap": 0.5313625963268062
+  },
+  "b75": {
+   "p": 0.75,
+   "series": "B",
+   "iia": 0.3983402489626556,
+   "f": 0.26542755720886024,
+   "excess": 0.15379080945459314,
+   "n_excess": 40,
+   "overlap": 0.4562778338307948
+  },
+  "scram2": {
+   "p": 1.0,
+   "series": "B",
+   "iia": 0.17842323651452283,
+   "f": 0.2414724626080488,
+   "excess": 0.13803518169786588,
+   "n_excess": 40,
+   "overlap": 0.37904949744255767
+  }
+ },
+ "manipulation_spearman_iia_vs_p": {
+  "A": -0.9999999999999999,
+  "B": -0.9999999999999999
+ },
+ "pooled_fit_excess_on_iia": {
+  "slope": 0.20621944441155426,
+  "intercept": 0.09106798057408828
+ }
+}

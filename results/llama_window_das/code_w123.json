@@ -1,0 +1,45 @@
+{
+ "name": "w123",
+ "positions": [
+  1,
+  2,
+  3
+ ],
+ "rank": 16,
+ "trained": true,
+ "seed": null,
+ "dev_iia": 0.4553191489361702,
+ "selected_epoch": 3,
+ "log": [
+  {
+   "epoch": 1,
+   "train_loss": 1.5745295941132649,
+   "dev_iia": 0.3829787234042553
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.783684267217685,
+   "dev_iia": 0.4340425531914894
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.6346436358813737,
+   "dev_iia": 0.4553191489361702
+  },
+  {
+   "epoch": 4,
+   "train_loss": 0.580103937498865,
+   "dev_iia": 0.4085106382978723
+  }
+ ],
+ "n_train": 2124,
+ "n_dev": 235,
+ "orth_err": 4.76837158203125e-07,
+ "zero_reproduces_clean": 1.0,
+ "captured_displacement_share": {
+  "1": 0.21351208920386,
+  "2": 0.21610866653866712,
+  "3": 0.19495304745147735
+ },
+ "hidden": 2048
+}

@@ -1,0 +1,7 @@
+{
+ "model": "llama_coconut",
+ "task": "gsm",
+ "split": "valid",
+ "n": 500,
+ "accuracy": 32.0
+}

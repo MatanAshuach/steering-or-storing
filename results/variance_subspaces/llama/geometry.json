@@ -1,0 +1,16 @@
+{
+ "model": "llama",
+ "t": 1,
+ "n_pairs": 2124,
+ "n_questions": 2124,
+ "pca_z": {
+  "explained_top16": 0.4321520324863578,
+  "overlap_with_code": 0.5295994464441945,
+  "code_explained": 0.26560442168753073
+ },
+ "pca_d": {
+  "explained_top16": 0.46462497072206155,
+  "overlap_with_code": 0.6049782779762358,
+  "code_explained": 0.3122458048243757
+ }
+}

@@ -1,0 +1,7 @@
+{
+ "model": "codi_gpt2:experiments/checkpoints/simcot-gpt2-codi/model-00001-of-00001.safetensors",
+ "task": "gsm",
+ "split": "valid",
+ "n": 500,
+ "accuracy": 40.2
+}

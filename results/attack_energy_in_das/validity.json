@@ -1,0 +1,12 @@
+{
+ "das_orthonormal_err": 3.5762786865234375e-07,
+ "random_orthonormal_err": 7.152557373046875e-07,
+ "zero_reproduces_clean": 1.0,
+ "full_reproduces_c1_target": 1.0,
+ "gates": {
+  "G1_orthonormal": true,
+  "G2_zero_is_clean": true,
+  "G3_delta_reproduces_target": true
+ },
+ "passed": true
+}

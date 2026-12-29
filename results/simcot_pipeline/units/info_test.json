@@ -1,0 +1,7 @@
+{
+ "model": "simcot_gpt2",
+ "task": "gsm8k",
+ "split": "test",
+ "both_correct": 298,
+ "bf16_agreement_first60": 1.0
+}

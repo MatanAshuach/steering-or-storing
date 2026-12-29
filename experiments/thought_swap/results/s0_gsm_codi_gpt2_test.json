@@ -1,0 +1,7 @@
+{
+ "model": "codi_gpt2",
+ "task": "gsm",
+ "split": "test",
+ "n": 1319,
+ "accuracy": 41.77407126611069
+}

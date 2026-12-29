@@ -1,0 +1,7 @@
+{
+ "model": "gpt2_coconut",
+ "task": "gsm",
+ "split": "test",
+ "n": 1319,
+ "accuracy": 33.131159969673995
+}

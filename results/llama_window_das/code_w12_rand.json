@@ -1,0 +1,22 @@
+{
+ "name": "w12_rand",
+ "positions": [
+  1,
+  2
+ ],
+ "rank": 16,
+ "trained": false,
+ "seed": 4236,
+ "dev_iia": 0.0,
+ "selected_epoch": null,
+ "log": [],
+ "n_train": 2124,
+ "n_dev": 235,
+ "orth_err": 4.76837158203125e-07,
+ "zero_reproduces_clean": 1.0,
+ "captured_displacement_share": {
+  "1": 0.007558381877326215,
+  "2": 0.007446433754730253
+ },
+ "hidden": 2048
+}
